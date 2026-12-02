@@ -1,0 +1,151 @@
+# Simplification of the compact edition
+
+## Baseline
+
+The starting commit is `72fead102f663d5c7a407964a13dc0cf9d977207` in
+`lsernau/grh-lean`. Work is local to `grh-compact/` on branch
+`simplify-grh`. The sibling `grh/` is a separate Lake project.
+
+| Item | Verified value |
+| --- | --- |
+| `lean-toolchain` | `leanprover/lean4:v4.35.0` |
+| Executable | Lean 4.35.0, x86_64 Linux release, commit `eb6cafb7290e8bd5f2937522d8d804f58f02bafc` |
+| Lake | 5.0.0-src+eb6cafb |
+| `lake-manifest.json` | format 1.3.0, SHA-256 `1390a02c1729c30db51ee0b19ea7199a129ed899ac571a48956da719573590ae` |
+| Mathlib in lakefile, lockfile and checkout | `56a005855ea17e0b0958f73ec801ae140b0a1679` |
+| `src/Statements.lean` | SHA-256 `79ef7ca776e42abe1f46caee13ea09bd19f1e2d0b1620d8d5d200258f33b47bf` |
+
+All nine dependency checkout HEADs matched the lockfile and all nine had
+clean Git status. The project initially had cached external artifacts and
+no `.lake/build`. Its Lean search path contains the nine package artifact
+directories, this compact project's build directory, and the pinned
+toolchain. A first-party build is in progress. Baseline axiom results are
+pending. The upstream README reports a successful build, three axioms for
+the exports, kernel replay and Comparator acceptance. Those last two are
+upstream reports.
+
+### Source measurements
+
+| Baseline scope | Files | Physical lines | Nonblank noncomment code lines | UTF-8 bytes |
+| --- | ---: | ---: | ---: | ---: |
+| Lib | 573 | 77,850 | 51,280 | 5,025,654 |
+| New | 219 | 34,948 | 24,850 | 2,393,231 |
+| Statements and Main | 2 | 29 | 19 | 1,302 |
+| **Complete build input under src** | **794** | **112,827** | **76,149** | **7,420,187** |
+| Upstream comparator fixture and axiom reporting script | 2 | 27 | 17 | 825 |
+| All original Lean in the compact project | 796 | 112,854 | 76,166 | 7,421,012 |
+
+`python3 scripts/count_source.py` measures every Lean file under `src`,
+including all imports, auxiliary definitions and proofs. Physical lines
+include comments and blank lines. Code lines have at least one
+non-whitespace character outside line comments and nested block comments.
+Inline code counts once, and quotes protect string contents. Bytes are
+measured before decoding. Additional files or directories can be passed
+explicitly. The comparator fixture contains five upstream `sorry`
+placeholders. No file under `src` imports the fixture or an audit script.
+There are no generated proof sources or external first-party proof data in
+the initial build. The target here is 10,000 **physical** lines, which would
+also meet the code-line bound.
+
+### What the five theorems say
+
+1. `riemannHypothesis` has type Mathlib's `RiemannHypothesis`. For each
+   complex s with ζ(s) = 0, excluding s = 1 and s = −2(n+1) for natural n,
+   Re(s) = 1/2. There is no critical-strip hypothesis.
+2. `riemannZeta_eq_zero_re` states the same formula under
+   `RiemannZetaZerosOnLine`. The explicit cast of n to ℂ gives the same
+   operation as the coercion in Mathlib.
+3. `LFunction_ne_zero_of_half_lt_re` quantifies over every natural N with
+   an instance of `NeZero N`, every complex Dirichlet character χ modulo N,
+   and every complex s. Its premises are 1/2 < Re(s) and (χ ≠ 1 ∨ s ≠ 1).
+   It asserts L(s,χ) ≠ 0. This includes nonprincipal characters at s = 1.
+4. `LFunction_eq_zero_re` has the same moduli, characters and points. Given
+   0 < Re(s), Re(s) < 1, and L(s,χ) = 0, it concludes Re(s) = 1/2.
+5. `LFunction_eq_zero_re_of_isPrimitive` introduces χ.IsPrimitive before
+   quantifying over s in the same open strip. The proof specializes (4).
+
+I compared the source with the pinned Mathlib files under `Mathlib/`:
+
+* `NumberTheory/LSeries/RiemannZeta.lean` defines ζ by
+  `hurwitzZetaEven 0`, states its trivial zeros and defines the RH formula.
+* `NumberTheory/DirichletCharacter/Basic.lean` defines the characters as
+  `MulChar (ZMod N) ℂ`. Primitivity means the conductor equals N, where the
+  conductor is the minimum level through which χ factors.
+  `NumberTheory/MulChar/Basic.lean` gives the principal character value 1
+  on units and 0 on nonunits. Lean's `Init/Data/NeZero.lean` supplies N ≠ 0.
+* `NumberTheory/LSeries/DirichletContinuation.lean` defines
+  `DirichletCharacter.LFunction` using `ZMod.LFunction`. In
+  `NumberTheory/LSeries/ZMod.lean` this is a finite linear combination of
+  Hurwitz zeta functions with the factor N^(−s). The continuation agrees
+  with the Dirichlet series for Re(s) > 1 and specializes to ζ at modulus 1.
+  `LFunction_ne_zero_of_one_le_re` in `LSeries/Nonvanishing.lean`
+  supplies the closed half-plane Re(s) ≥ 1. The interval 1/2 < Re(s) < 1
+  needs additional mathematics.
+
+I found no mismatch between these five source statements and the claimed
+scope in the README. The statement module imports only Mathlib.
+
+## Dependency map and reduction candidates
+
+A source traversal starting at `Main` visits **all 794** modules under
+`src`. The only external import name at this boundary is `Mathlib`.
+`Main` imports `New.Main`, whose direct imports are `Statements`,
+`New.Data.DataExist` and `New.Endgame.LongForms`.
+
+* The sole unconditional input to the five exports is `New.grh`.
+  `New.zeta_zeros_on_line` specializes it at modulus 1 and applies the
+  completed zeta functional equation. `New.zeros_on_line` uses the
+  primitive functional equation, with the Euler factors from change of
+  level accounted for by `LFunction_one_sub_eq_zero`.
+* `New.grh` induces the character to modulus 18480 N, applies
+  `entireL_ne_zero_of_primeError_le`, and supplies
+  `eventually_primeError_le_rpow`. The criterion uses Landau's argument
+  and simultaneous quadratic-twist nonvanishing.
+* The eventual bound uses `exists_data`, a second-scale estimate
+  `IsPolar.exists_window_sub_mul_le`, `Data.remainder_eq`, and
+  `star_inequality`. The last compares upper and lower bounds for one
+  family's covolume and divides by its positive ambient dimension.
+* The upper bound `Data.exists_family_covolumeSq_le` chooses independent
+  rows using A (`Data.short_forms`, integral column estimates and seesaw)
+  and B (`Data.enough_forms`, a dimension estimate). The lower bound C
+  (`Data.integral_forms_long`) applies the product formula to volume
+  ratios for fit twists. It uses `Data.heightLe_volume_rows` (basis
+  completion, crude rows and a determinant) and
+  `Data.heightLe_volume_ratio_sq` (factorization into individual lifts
+  and height estimates).
+
+The largest areas by code lines are Lib/Shimura (5,972), Lib/Weil (5,924),
+Lib/General (5,107), New/Filling (4,780), Lib/Cohomology (4,687),
+Lib/ClassField (4,383), Lib/Adelic (4,336) and Lib/DiscreteSeries (3,982).
+Removing import-unreachable modules gives zero reduction. Candidate work
+is to trace first-party constants in the actual elaborated proofs, find
+developments dispensable at the declaration level, and test whether the
+large inputs to the dimension or covolume estimates can be replaced by
+weaker, more direct bounds. Reformatting or deleting mathematical
+explanations alone would leave 76,149 code lines.
+
+## Recovery
+
+Run from the compact edition's directory. The local logs in
+`.lake/simplify/` survive ordinary incremental builds.
+
+```sh
+git status --short --branch
+git log -5 --oneline
+sha256sum lean-toolchain lake-manifest.json src/Statements.lean
+lean --version
+git -C .lake/packages/mathlib rev-parse HEAD
+python3 scripts/count_source.py
+free -h
+ps -C lean,lake -o pid,ppid,etime,rss,comm
+mkdir -p .lake/simplify
+# If external artifacts are missing, fetch the pinned cache with lake exe cache get.
+# In an interrupted build, resume this same invocation.
+LEAN_NUM_THREADS=3 nice -n 10 lake --fail-fast build > .lake/simplify/build.log 2>&1
+lake env lean scripts/CheckTypes.lean
+lake env lean scripts/PrintAxioms.lean
+```
+
+Use the original commit for the original sources and attribution. The
+active baseline log is `.lake/simplify/baseline-build.log`. Before
+starting another build, inspect this log and running processes.
