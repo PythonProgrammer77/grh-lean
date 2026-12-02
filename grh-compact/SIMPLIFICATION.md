@@ -1,5 +1,9 @@
 # Simplification of the compact edition
 
+The current goal is meaningful, readable simplification of the full five-theorem
+proof. The user removed the 10,000-line target at the clean recovery checkpoint.
+Physical lines, nonblank noncomment code lines and bytes remain comparison measures.
+
 ## Baseline
 
 The starting commit is `72fead102f663d5c7a407964a13dc0cf9d977207` in
@@ -55,8 +59,7 @@ placeholders. No file under `src` imports the fixture or an audit script.
 There are no generated proof sources or external first-party proof data in
 the initial build. Including the two new type and dependency diagnostics
 brings the pre-edit inventory to 798 files, 112,911 physical lines,
-76,213 code lines and 7,423,601 bytes. The target here is 10,000
-**physical** lines, which would also meet the code-line bound.
+76,213 code lines and 7,423,601 bytes. The initial 10,000-line goal used physical lines.
 
 ### What the five theorems say
 
@@ -205,7 +208,7 @@ traversal with Lean's source index and required a declaration keyword
 and the matching last component of the name on the same source line.
 This counts each physical line once. It includes 6,991 lemma lines and
 2,125 definition lines. Keeping every one of those declarations as a
-separate command already exceeds the physical-line target before
+separate command already exceeded the original size target before
 counting any multiline proof.
 
 The declaration graph also distinguishes shared inputs. For example,
@@ -218,6 +221,23 @@ determinant on the span of the selected rows, avoiding completion by
 the determinant on the **full** space of good forms. The selected span
 has a dimension estimate but no proved invariance under the Hecke
 operators. Restricting the determinant would require a new comparison.
+
+There is also a precise limitation on using Theorem B to complete the
+basis with more short translates. Let W have complex dimension d ≥ 1
+and let H be a hyperplane. The single inclusion H → W satisfies the
+actual `IsSpread` hypothesis with η = 1/(2d). Its images span only H.
+Indeed, if a subspace F has dimension k and H ∩ F has dimension t,
+then t ≤ k and t ≤ d − 1. After clearing denominators, the spread
+bound follows from
+
+    (d − 1)(d + k + 1) − 2dt = (d − 1)(k − t) + (d + 1)(d − 1 − t) ≥ 0.
+
+I checked the inclusion example in Lean against the project's
+`IsSpread` definition in the local diagnostic
+`.lake/simplify/Hyperplane.lean`. Thus even an arbitrarily small
+positive spread error, when compared across growing dimensions,
+can leave a missing row. An argument specific to the actual translated
+columns would be needed to replace the completion in Theorem C.
 
 ## Verified changes
 
@@ -301,6 +321,39 @@ After simplification its final call to `grind` had the negation of
 for the zero vector. This is a source elaboration dependency that the
 final proof term can omit. Trial sizes are excluded from the verified
 counts above.
+
+The complete fourth log named eight failing modules. The remaining
+errors involved the Picard class of a product in `FlatClosure`,
+`AppellHumbert` and `ArcExtension`, block matrices in
+`SmoothFormPairing`, the integral Galois action in `WeilDataOfE`, and
+coercions from `DiscreteUnits.ofNeZero` in `GaussSums`.
+`KisinModuleDefs` exhausted the existing 4,000,000-heartbeat limit
+during weak-head normalization and left further diagonal-tensor goals
+open. The full log is `.lake/simplify/recovery/clean-build-4.log` with
+SHA-256 `f61730b5bdecba71c16f2c12c9e29b0fd95e88bae1da58c8005e499e6f811828`.
+
+I saved the failed patch locally, restored all 13 differing source
+files directly from `412ffc7`, and compared all 794 restored sources
+byte-for-byte with the committed project. I then re-elaborated all
+eight previously failing files in separate Lean invocations, supplying
+the committed checkpoint's imports and Lake setup options. All eight
+passed at the original heartbeat limit. Their individual logs are
+under `.lake/simplify/recovery/rechecks/`. The failed copy counted
+112,778 physical lines, 76,126 code lines and 7,417,661 bytes. Its
+23-line code reduction was rejected. No trial removal entered the
+branch.
+
+The independent clean build of the recovered proof at `412ffc7` completed
+all 9,843 jobs. Its compact-only archive contained all 794 sources and
+started with an empty first-party build directory. All 793 imported
+first-party modules resolved inside that directory, as did Main. None
+of the nine package build directories contained a first-party module of
+the same name. The five type checks and the five axiom reports matched
+the baseline byte for byte. I compared the clean sources against the
+working checkpoint and retained the build, search path, type, axiom
+and module-resolution logs under `.lake/simplify/recovery/`. The clean
+build log has SHA-256
+`9f923165f5b2fb5c79a7929c36cdfc1f2044a2972d8baf8c82b42100f2e9647a`.
 
 ## Recovery
 
