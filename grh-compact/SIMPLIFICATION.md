@@ -124,6 +124,57 @@ large inputs to the dimension or covolume estimates can be replaced by
 weaker, more direct bounds. Reformatting or deleting mathematical
 explanations alone would leave 76,149 code lines.
 
+### Evidence for choosing cuts
+
+Deleting one vertex from the *import* graph and traversing from Main again
+gives the following branch sizes. These counts include the omitted vertex.
+They quantify what a replacement would have to make unnecessary.
+
+| Omitted module | Modules lost | Code lines lost |
+| --- | ---: | ---: |
+| New.Endgame.LongForms | 582 | 58,929 |
+| Lib.GaloisRep.Main.AvatarCompatibility | 117 | 12,381 |
+| Lib.GaloisRep.Main.SeedRepresentation | 111 | 11,696 |
+| New.Selmer.FitTwistsExist | 61 | 6,447 |
+| New.Filling.FillingTheorem | 21 | 3,727 |
+
+For example, the last module proves a quantitative spreading estimate for
+ramified columns and also proves that the row dimension is positive.
+Dropping the positivity conclusion from Theorem B would still require the
+spreading estimate to select enough translates. Odd-rank compatibility
+alone also falls short of the uses of spherical compatibility. The chosen
+row rank is odd, the column rank is even, and the argument uses the
+evenness of the number of lifts in the marked-prime analysis.
+
+As a test of declaration-level tracing, I followed the two output proofs
+of `New.Endgame.OneSidedCriterion` in Lean's elaborated environment.
+They reach 259 first-party constants (including generated auxiliaries)
+in nine modules. Their import closure has 18 modules. This is a local
+measurement for those two lemmas. For example, they use the quadratic
+twist estimate but use no declaration from `Lib.Analytic.Primes.AuxiliaryPrimes`
+in its own right. Its prime-window estimate is used separately in
+`New.Data.DataExist`.
+
+A text scan found no exact repeated complete proof paragraphs longer
+than 50 whitespace-separated words in the compact source. Repeated
+*mathematical* operations include changing from an imprimitive character
+to its conductor, transporting matrix identities across choices of
+decidable equality, and scaling the same family of projected forms in
+the two bounds. The compact source already calls Mathlib's
+`IsCompact.eventually_forall_of_forall_eventually` and
+`Complex.dist_le_div_mul_dist_of_mapsTo_ball` in the two candidate
+wrappers identified by the scout. Neither replacement would eliminate a
+long argument.
+
+The main thread's recorded model is `gpt-6.2-astra` with `ultra`
+reasoning. The single read-only scout was launched as `gpt-6-luna`
+with `high` reasoning and reused for the bounded Mathlib search.
+I also checked the four local propositions by definitional equality in
+a separate Lean process importing only Statements, including replacing
+primitivity by equality between the conductor and modulus. None of the
+794 first-party module names has a conflicting compiled module in any
+of the nine external package search directories.
+
 ## Recovery
 
 Run from the compact edition's directory. The local logs in
