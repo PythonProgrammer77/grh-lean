@@ -186,6 +186,32 @@ primitivity by equality between the conductor and modulus. None of the
 794 first-party module names has a conflicting compiled module in any
 of the nine external package search directories.
 
+## Verified changes
+
+### Use the short columns directly in the Gram bound
+
+The short columns already span by `Data.span_short_ramifiedColumns`.
+Theorem A now gives size and index bounds directly on this set for one
+rational scaling of the projected Poincaré maps. This removes the
+existentially specified family of maps, its defining equality and the
+intermediate set inclusion. Theorem B supplies exactly the two dimension
+estimates used for choosing translates. The chosen family now carries the
+explicit upper bound for its index all the way to `star_inequality`.
+The lower covolume estimate and the mathematical argument are the same.
+
+| Required proof source | Files | Physical | Code | Bytes |
+| --- | ---: | ---: | ---: | ---: |
+| Baseline | 794 | 112,827 | 76,149 | 7,420,187 |
+| Short-column and index change | 794 | 112,822 | 76,151 | 7,419,535 |
+
+The shorter interface saves five physical lines and 652 bytes. The code
+line count increases by two. I rebuilt the changed modules through
+`Main`, checked all five exact types and compared both audit outputs
+byte-for-byte to baseline. The logs are `.lake/simplify/short-index.log`,
+`short-index-types.log` and `short-index-axioms.log`. The declaration
+walk in the separate baseline process loaded its environment before
+these edits.
+
 ## Recovery
 
 Run from the compact edition's directory. The local logs in
