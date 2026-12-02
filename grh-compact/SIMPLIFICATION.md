@@ -198,6 +198,16 @@ All 47 are definitional simp lemmas proved by reflexivity. A proof term
 can omit such a lemma even when the simplifier needs its rewrite rule
 to find the proof. A source-only rebuild tests whether each cut works.
 
+In the 791 modules with untouched source positions after the first two
+proof changes, 10,282 distinct physical lines introduce a named
+declaration reached by the baseline proofs. I intersected the term
+traversal with Lean's source index and required a declaration keyword
+and the matching last component of the name on the same source line.
+This counts each physical line once. It includes 6,991 lemma lines and
+2,125 definition lines. Keeping every one of those declarations as a
+separate command already exceeds the physical-line target before
+counting any multiline proof.
+
 The declaration graph also distinguishes shared inputs. For example,
 `sphericalCompat_of_odd` is needed on more than one route below
 `star_inequality`. Bypassing just `integral_forms_long` does not eliminate
@@ -250,6 +260,48 @@ bytes in 794 build-input files. The incremental build through Main and
 all five type and axiom checks passed. The logs have the prefix
 `.lake/simplify/dimension-loss`.
 
+### Compiling checkpoint and the failed rewrite-rule trial
+
+| Proof revision | Physical | Code | Bytes | Change in code lines at this step |
+| --- | ---: | ---: | ---: | ---: |
+| `72fead1` baseline | 112,827 | 76,149 | 7,420,187 | — |
+| `f8088c5` use short columns and carry the index explicitly | 112,822 | 76,151 | 7,419,535 | +2 |
+| `412ffc7` bound the missing rows before cancellation | 112,819 | 76,149 | 7,419,292 | −2 |
+
+I reran the full default Lake target at `412ffc7` in the project
+checkout. It passed all 9,843 jobs. Both the exact-type output and the
+five individual axiom reports matched baseline byte-for-byte. The logs
+are in `.lake/simplify/recovery/`. Both the exported declaration source
+and the statement-defining source match the original commit.
+
+The trial removal of 47 reflexivity lemmas was confined to a separate
+source copy in `/tmp`. Its first build started with no first-party compiled
+artifacts. The third build attempt exposed five remaining failing targets:
+
+* `FockTensor` needed pointwise evaluation of tensor products to rewrite
+  its inner-product integral. `LogTheta` needed the constant-coefficient
+  identity for its derivative and coefficient arguments.
+* In `CyclicNorm`, the unreduced image of a base unit obstructed the
+  product over cosets. In `SpaceBasic`, continuity of the matrix of a
+  reindexed isometry needed its submatrix formula. In `ThetaStructure`,
+  the induction on powers needed pullback along the identity.
+
+I restored the two affected source files and the individual rules
+`DiscreteUnits.val_ofBase`, `G.mat_reindex` and `LineBundle.pull_id`.
+The shell invocation that restored the last rule ended with exit status
+1. Its last command was `ps -C lake,lean`, which printed only its header.
+The restore produced no traceback. I checked the three declarations in
+the trial files, reran the restore steps under `set -e` in a separate
+replica, and verified all three files kept identical SHA-256 hashes.
+
+The fourth build reached a different proof, `fockMatrixCoeff_eq_realInner`.
+After simplification its final call to `grind` had the negation of
+`(0 : Model H) 0 = 0` in context. The removed rule
+`Heisenberg.IsVacuum.zero_apply` is exactly the pointwise evaluation rule
+for the zero vector. This is a source elaboration dependency that the
+final proof term can omit. Trial sizes are excluded from the verified
+counts above.
+
 ## Recovery
 
 Run from the compact edition's directory. The local logs in
@@ -277,3 +329,30 @@ lake env lean scripts/ProofDependencies.lean
 Use the original commit for the original sources and attribution. The
 active baseline log is `.lake/simplify/baseline-build.log`. Before
 starting another build, inspect this log and running processes.
+
+To reproduce the committed checkpoint independently from a fresh
+directory, run the following from `grh-compact/` in Bash. Archiving the
+compact subtree excludes the sibling implementation. The only shared
+directory is the external package cache. The first-party output is
+built inside the new directory.
+
+```sh
+set -euo pipefail
+project_dir=$(pwd)
+verify_dir=$(mktemp -d /var/tmp/grh-compact-checkpoint.XXXXXX)
+git -C .. archive 412ffc7:grh-compact | tar -x -C "$verify_dir"
+mkdir -p "$verify_dir/.lake/simplify"
+ln -s "$project_dir/.lake/packages" "$verify_dir/.lake/packages"
+cd "$verify_dir"
+test ! -e .lake/build
+unset LEAN_PATH LEAN_SRC_PATH
+lake env printenv LEAN_PATH
+free -h
+ps -C lake,lean -o pid,ppid,etime,rss,comm || true
+LEAN_NUM_THREADS=2 nice -n 12 lake --fail-fast build > .lake/simplify/build.log 2>&1
+lake env lean scripts/CheckTypes.lean > .lake/simplify/CheckTypes.log
+lake env lean scripts/PrintAxioms.lean > .lake/simplify/PrintAxioms.log
+cmp "$project_dir/.lake/simplify/baseline-types.log" .lake/simplify/CheckTypes.log
+cmp "$project_dir/.lake/simplify/baseline-axioms.log" .lake/simplify/PrintAxioms.log
+python3 scripts/count_source.py
+```
