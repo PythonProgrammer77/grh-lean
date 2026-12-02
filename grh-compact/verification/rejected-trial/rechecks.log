@@ -1,0 +1,8 @@
+Lib.Weil.Fock.FockHarmonicCoeff passed
+Lib.Shimura.ThetaModuli.FlatClosure passed
+Lib.Adelic.CuspForms.SmoothFormPairing passed
+Lib.Shimura.Uniformisation.AppellHumbert passed
+New.Data.WeilDataOfE passed
+Lib.Shimura.Extension.ArcExtension passed
+Lib.Cyclotomic.Stickelberger.GaussSums passed
+Lib.PadicHodge.WachGamma.KisinModuleDefs passed

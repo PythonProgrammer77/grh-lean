@@ -1,0 +1,2124 @@
+⚠ [9047/9843] Replayed Lib.General.LinearAlgebra.Base
+warning: src/Lib/General/LinearAlgebra/Base.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9057/9843] Replayed Lib.Adelic.Adeles.AdeleTopology
+warning: src/Lib/Adelic/Adeles/AdeleTopology.lean:13:18: `multiplicity_eq_one_of_not_finiteMultiplicity` does not have the `[simp]` attribute
+warning: src/Lib/Adelic/Adeles/AdeleTopology.lean:31:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+warning: src/Lib/Adelic/Adeles/AdeleTopology.lean:121:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9059/9843] Replayed Lib.ClassField.HeckeL.EulerProduct
+warning: src/Lib/ClassField/HeckeL/EulerProduct.lean:281:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9060/9843] Replayed Lib.General.Groups.ArtinDefs
+warning: src/Lib/General/Groups/ArtinDefs.lean:42:39: `nhds_basis_clopen` has been deprecated: Use `nhds_basis_isClopen` instead
+
+Note: The updated constant has a different type:
+  ∀ {X : Type u_1} [inst : TopologicalSpace X] [ZeroDimensionalSpace X] (x : X),
+    (nhds x).HasBasis (fun s ↦ IsClopen s ∧ x ∈ s) _root_.id
+instead of
+  ∀ {X : Type u_1} [inst : TopologicalSpace X] [ZeroDimensionalSpace X] (x : X),
+    (nhds x).HasBasis (fun s ↦ x ∈ s ∧ IsClopen s) _root_.id
+⚠ [9062/9843] Replayed Lib.General.LinearAlgebra.ValuedMatrix
+warning: src/Lib/General/LinearAlgebra/ValuedMatrix.lean:73:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9064/9843] Replayed Lib.Adelic.Adeles.IdeleHilbert90
+warning: src/Lib/Adelic/Adeles/IdeleHilbert90.lean:177:60: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9073/9843] Replayed Lib.Adelic.QuotientMeasure.Packing
+warning: src/Lib/Adelic/QuotientMeasure/Packing.lean:110:58: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [9074/9843] Replayed Lib.Adelic.QuotientMeasure.Unimodular
+info: src/Lib/Adelic/QuotientMeasure/Unimodular.lean:145:65: Try this:
+  [apply] field_simp
+⚠ [9079/9843] Replayed Lib.Adelic.Hecke.HeckeBasic
+warning: src/Lib/Adelic/Hecke/HeckeBasic.lean:66:73: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9080/9843] Replayed Lib.General.LinearAlgebra.ColumnLattices
+warning: src/Lib/General/LinearAlgebra/ColumnLattices.lean:156:17: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Lib/General/LinearAlgebra/ColumnLattices.lean:156:42: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [9085/9843] Replayed Lib.General.NumberTheory.Embeddings
+info: src/Lib/General/NumberTheory/Embeddings.lean:12:8: Try these:
+  [apply] [grind .] for pattern: [@star (RingHom #3 `[ℂ] _ `[Complex.instSemiring.toNonAssocSemiring]) _ #0]
+  [apply] [grind
+    =>] for pattern: [IsTotallyComplex #3 #2, @star (RingHom _ `[ℂ] _ `[Complex.instSemiring.toNonAssocSemiring]) _ #0]
+⚠ [9088/9843] Replayed Lib.General.Algebra.AdicRingHomExt
+warning: src/Lib/General/Algebra/AdicRingHomExt.lean:137:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9090/9843] Replayed Lib.General.LinearAlgebra.HaarUnique
+warning: src/Lib/General/LinearAlgebra/HaarUnique.lean:82:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9091/9843] Replayed Lib.General.LinearAlgebra.HuaIntegral
+warning: src/Lib/General/LinearAlgebra/HuaIntegral.lean:26:34: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9094/9843] Replayed Lib.Adelic.Hecke.ClassMean
+warning: src/Lib/Adelic/Hecke/ClassMean.lean:69:58: This simp argument is unused:
+  Set.subset_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [card_preimage, filter_eq_self.2, ← mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9098/9843] Replayed Lib.Adelic.Witt.FrameAction
+warning: src/Lib/Adelic/Witt/FrameAction.lean:131:95: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9099/9843] Replayed Lib.Weil.Construction.Model
+warning: src/Lib/Weil/Construction/Model.lean:89:73: `LinearIsometry.lipschitz` has been deprecated: Use `LinearIsometry.lipschitzWith` instead
+⚠ [9108/9843] Replayed Lib.PadicHodge.PeriodRings.CpIntegers
+warning: src/Lib/PadicHodge/PeriodRings/CpIntegers.lean:102:41: `Isometry.lipschitz` has been deprecated: Use `Isometry.lipschitzWith` instead
+ℹ [9110/9843] Replayed Lib.Shimura.Uniformisation.LieExponential
+info: src/Lib/Shimura/Uniformisation/LieExponential.lean:247:78: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9116/9843] Replayed Lib.Cohomology.Etale.TestRings
+warning: src/Lib/Cohomology/Etale/TestRings.lean:47:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9118/9843] Replayed Lib.General.Combinatorics.Average
+warning: src/Lib/General/Combinatorics/Average.lean:63:38: `SetLike.le_def` has been deprecated: Use `IsConcreteLE.le_iff` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_def` to `IsConcreteLE.le_iff x`).
+⚠ [9127/9843] Replayed Lib.General.Geometry.PointFunctions
+warning: src/Lib/General/Geometry/PointFunctions.lean:104:82: This simp argument is unused:
+  lift_fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [*]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9132/9843] Replayed Lib.GaloisRep.Pseudocharacter.FibreSum
+warning: src/Lib/GaloisRep/Pseudocharacter/FibreSum.lean:135:65: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Lib/GaloisRep/Pseudocharacter/FibreSum.lean:161:91: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: src/Lib/GaloisRep/Pseudocharacter/FibreSum.lean:167:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+warning: src/Lib/GaloisRep/Pseudocharacter/FibreSum.lean:153:23: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [9141/9843] Replayed Lib.General.NumberTheory.ClassNumberBound
+info: src/Lib/General/NumberTheory/ClassNumberBound.lean:23:83: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9147/9843] Replayed Statements
+warning: src/Statements.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9149/9843] Replayed Lib.ClassField.Places.AdeleNorm
+warning: src/Lib/ClassField/Places/AdeleNorm.lean:106:4: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9151/9843] Replayed Lib.Weil.Construction.GaussSumSign
+warning: src/Lib/Weil/Construction/GaussSumSign.lean:18:40: `IsIntegral.exists_int_iff_exists_rat` has been deprecated: Use `IsIntegral.mem_range_ratCast_iff` instead
+⚠ [9157/9843] Replayed Lib.Adelic.Unitary.CongruenceLevel
+warning: src/Lib/Adelic/Unitary/CongruenceLevel.lean:51:55: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9159/9843] Replayed Lib.General.NumberTheory.UpsilonValues
+warning: src/Lib/General/NumberTheory/UpsilonValues.lean:60:18: `multiplicity_eq_one_of_not_finiteMultiplicity` does not have the `[simp]` attribute
+ℹ [9162/9843] Replayed Lib.Weil.Fock.FockAction
+info: src/Lib/Weil/Fock/FockAction.lean:49:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9167/9843] Replayed Lib.CM.Sigma.SigmaFunction
+warning: src/Lib/CM/Sigma/SigmaFunction.lean:130:32: This simp argument is unused:
+  image_pair
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [Submodule.map_span, SetLike.ext_iff, Submodule.mem_span_pair, ← forall_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9180/9843] Replayed Lib.Cohomology.Hodge.CupProduct
+warning: src/Lib/Cohomology/Hodge/CupProduct.lean:130:42: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: src/Lib/Cohomology/Hodge/CupProduct.lean:184:71: Try this:
+  [apply] rfl
+⚠ [9181/9843] Replayed Lib.Cohomology.Etale.Partitions
+warning: src/Lib/Cohomology/Etale/Partitions.lean:52:2: syntax 'Lean.Parser.Tactic.rwaAtLegacyLocation' has been deprecated: use `rw [...] at ... <;> assumption` instead
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9185/9843] Replayed Lib.Cohomology.Etale.AcyclicTests
+warning: src/Lib/Cohomology/Etale/AcyclicTests.lean:53:10: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+warning: src/Lib/Cohomology/Etale/AcyclicTests.lean:52:70: macro 'Lean.Parser.Term.fun' (expanded from 'Lean.Parser.Term.anonymousCtor') produces deprecated syntax 'Mathlib.Tactic.Peel.peel': use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+ℹ [9190/9843] Replayed New.TwistedHecke.TwistingData
+info: src/New/TwistedHecke/TwistingData.lean:100:17: Try these:
+  [apply] [grind! .] for pattern: [@HPow.hPow #7 `[ℕ] _ _ #3 #2]
+  [apply] [grind! =>] for pattern: [@LE.le #7 _, @LE.le _ _ (@OfNat.ofNat _ `[1] _) #3, @HPow.hPow _ `[ℕ] _ _ #3 #2]
+⚠ [9191/9843] Replayed New.TwistedHecke.DeepFormCost
+warning: src/New/TwistedHecke/DeepFormCost.lean:70:22: This simp argument is unused:
+  coeff_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [polyOfCoeffs, ι, prod_fintype, prod_ite, ← map_pow, ← map_prod, coeff_prod_X_pow] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9192/9843] Replayed New.Core.ModuleIndex
+warning: src/New/Core/ModuleIndex.lean:40:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9194/9843] Replayed New.Data.Different
+info: src/New/Data/Different.lean:158:64: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: src/New/Data/Different.lean:342:18: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9196/9843] Replayed Lib.Adelic.Adeles.AdelicModulus
+warning: src/Lib/Adelic/Adeles/AdelicModulus.lean:21:59: This simp argument is unused:
+  toAdd_unzero_eq_log
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [FinitePlace.norm_def, WithZeroMulInt.toNNReal]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [9201/9843] Built Lib.Weil.Fock.FockTensor (10s)
+info: src/Lib/Weil/Fock/FockTensor.lean:61:48: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9202/9843] Replayed Lib.GLn.SchurModule.Interlacing
+warning: src/Lib/GLn/SchurModule/Interlacing.lean:39:21: This simp argument is unused:
+  coeff_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Ψ, aevalTower, eval₂_eq, b, -pow_ite, -Prod.mk.injEq, prod_pow_eq_pow_sum, -map_aeval, ↓if_mem_support,
+    Polynomial.coeff_X_pow_mul', ← Polynomial.comp_eq_aeval]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9203/9843] Replayed Lib.CM.Sigma.CurveTheta
+warning: src/Lib/CM/Sigma/CurveTheta.lean:234:19: This simp argument is unused:
+  image_pair
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [scaledIdeal, map_span, span_mul_span]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9207/9843] Replayed Lib.DiscreteSeries.Bruhat.BigCell
+warning: src/Lib/DiscreteSeries/Bruhat/BigCell.lean:338:15: `measurable_pi_lambda` has been deprecated: Use `Measurable.of_eval` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵a̵s̵u̵r̵a̵b̵l̵e̵_̵p̵i̵_̵l̵a̵m̵b̵d̵a̵M̲e̲a̲s̲u̲r̲a̲b̲l̲e̲.̲o̲f̲_̲e̲v̲a̲l̲
+warning: src/Lib/DiscreteSeries/Bruhat/BigCell.lean:338:15: `measurable_pi_lambda` has been deprecated: Use `Measurable.of_eval` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵a̵s̵u̵r̵a̵b̵l̵e̵_̵p̵i̵_̵l̵a̵m̵b̵d̵a̵M̲e̲a̲s̲u̲r̲a̲b̲l̲e̲.̲o̲f̲_̲e̲v̲a̲l̲
+warning: src/Lib/DiscreteSeries/Bruhat/BigCell.lean:338:36: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [9208/9843] Replayed Lib.Shimura.GoodReduction.ThetaOrthogonality
+info: src/Lib/Shimura/GoodReduction/ThetaOrthogonality.lean:147:85: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9211/9843] Replayed Lib.General.Geometry.OpenSubfunctors
+warning: src/Lib/General/Geometry/OpenSubfunctors.lean:113:33: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+warning: src/Lib/General/Geometry/OpenSubfunctors.lean:137:41: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9214/9843] Replayed New.TwistedHecke.ClassMeans
+warning: src/New/TwistedHecke/ClassMeans.lean:99:36: This simp argument is unused:
+  ite_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [Y, apply_ite, a.2 _]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9216/9843] Built Lib.ClassField.GaloisCohomology.DiscreteUnits (15s)
+⚠ [9221/9843] Replayed Lib.DiscreteSeries.Haar.HaarColumnChart
+warning: src/Lib/DiscreteSeries/Haar/HaarColumnChart.lean:54:50: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Lib/DiscreteSeries/Haar/HaarColumnChart.lean:55:36: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Lib/DiscreteSeries/Haar/HaarColumnChart.lean:55:58: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9223/9843] Replayed Lib.GLn.SchurModule.MinorBasis
+warning: src/Lib/GLn/SchurModule/MinorBasis.lean:36:11: This simp argument is unused:
+  coeff_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [HasLeadingTerm, sum, degree_le_iff, not_imp_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/GLn/SchurModule/MinorBasis.lean:57:48: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [9225/9843] Replayed Lib.CM.Sigma.PadicSeriesDefs
+info: src/Lib/CM/Sigma/PadicSeriesDefs.lean:83:85: Try this:
+  [apply] field_simp [h0]
+⚠ [9231/9843] Replayed Lib.General.Algebra.TensorCohomology
+warning: src/Lib/General/Algebra/TensorCohomology.lean:50:12: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+ℹ [9237/9843] Built Lib.General.Geometry.ProjectiveSpace (16s)
+info: src/Lib/General/Geometry/ProjectiveSpace.lean:183:29: Try these:
+  [apply] [grind
+    .] for pattern: [@LandsIn #6 #4 (@CategoryStruct.comp `[Scheme] `[Scheme.instCategory.toCategoryStruct] #4 #5 #6 #0 #3) #2]
+  [apply] [grind
+    =>] for pattern: [@LandsIn #6 #5 #3 #2, @LandsIn #6 #4 (@CategoryStruct.comp `[Scheme] `[Scheme.instCategory.toCategoryStruct] #4 #5 #6 #0 #3) #2]
+  [apply] [grind!
+    =>] for pattern: [@LandsIn #6 #5 #3 #2, @CategoryStruct.comp `[Scheme] `[Scheme.instCategory.toCategoryStruct] #4 #5 #6 #0 #3]
+⚠ [9238/9843] Replayed Lib.Analytic.QuadraticTwist.ZeroFreeTwist
+warning: src/Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean:67:34: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean:80:30: `Nat.sq_mul_squarefree` has been deprecated: Use `exists_sq_mul_squarefree` instead, which binds the witnesses in the order in which they appear.
+warning: src/Lib/Analytic/QuadraticTwist/ZeroFreeTwist.lean:126:70: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [9239/9843] Built Lib.Weil.Fock.MixedFockModel (12s)
+info: src/Lib/Weil/Fock/MixedFockModel.lean:37:16: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: src/Lib/Weil/Fock/MixedFockModel.lean:113:47: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: src/Lib/Weil/Fock/MixedFockModel.lean:147:38: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9241/9843] Built Lib.Adelic.Witt.SpaceOperations (11s)
+⚠ [9245/9843] Replayed Lib.DiscreteSeries.Haar.SphereFibreIntegral
+info: src/Lib/DiscreteSeries/Haar/SphereFibreIntegral.lean:35:74: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: src/Lib/DiscreteSeries/Haar/SphereFibreIntegral.lean:28:53: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Lib/DiscreteSeries/Haar/SphereFibreIntegral.lean:33:35: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9246/9843] Replayed Lib.DiscreteSeries.Rigidity.CasimirBound
+warning: src/Lib/DiscreteSeries/Rigidity/CasimirBound.lean:83:79: `SetLike.le_def` has been deprecated: Use `IsConcreteLE.le_iff` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_def` to `IsConcreteLE.le_iff x`).
+
+Hint: Replace the deprecated name:
+  l̵e̵_̵d̵e̵f̵I̲s̲C̲o̲n̲c̲r̲e̲t̲e̲L̲E̲.̲l̲e̲_̲i̲f̲f̲
+warning: src/Lib/DiscreteSeries/Rigidity/CasimirBound.lean:84:32: `SetLike.le_def` has been deprecated: Use `IsConcreteLE.le_iff` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_def` to `IsConcreteLE.le_iff x`).
+
+Hint: Replace the deprecated name:
+  l̵e̵_̵d̵e̵f̵I̲s̲C̲o̲n̲c̲r̲e̲t̲e̲L̲E̲.̲l̲e̲_̲i̲f̲f̲
+warning: src/Lib/DiscreteSeries/Rigidity/CasimirBound.lean:84:32: `SetLike.le_def` has been deprecated: Use `IsConcreteLE.le_iff` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_def` to `IsConcreteLE.le_iff x`).
+
+Hint: Replace the deprecated name:
+  l̵e̵_̵d̵e̵f̵I̲s̲C̲o̲n̲c̲r̲e̲t̲e̲L̲E̲.̲l̲e̲_̲i̲f̲f̲
+info: src/Lib/DiscreteSeries/Rigidity/CasimirBound.lean:108:17: Try this:
+  [apply] [grind =] for pattern: [@Neg.neg _ _ #0]
+info: src/Lib/DiscreteSeries/Rigidity/CasimirBound.lean:182:2: Try this:
+  [apply] field_simp
+⚠ [9247/9843] Replayed Lib.ClassField.Places.PadicDecomposition
+info: src/Lib/ClassField/Places/PadicDecomposition.lean:56:67: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: src/Lib/ClassField/Places/PadicDecomposition.lean:108:79: `Topology.IsInducing.topologicalGroup` has been deprecated: Use `Topology.IsInducing.isTopologicalGroup` instead
+⚠ [9250/9843] Replayed Lib.PadicHodge.PeriodRings.BdR
+warning: src/Lib/PadicHodge/PeriodRings/BdR.lean:131:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9252/9843] Replayed Lib.Cohomology.ProperBaseChange.SubringSplitting
+warning: src/Lib/Cohomology/ProperBaseChange/SubringSplitting.lean:39:10: macro 'Lean.Parser.Term.paren' produces deprecated syntax 'Mathlib.Tactic.Peel.peel': use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+ℹ [9254/9843] Replayed New.TwistedHecke.FrobeniusFactors
+info: src/New/TwistedHecke/FrobeniusFactors.lean:130:33: Try this:
+  [apply] field_simp
+⚠ [9256/9843] Replayed Lib.ClassField.HeckeL.HeckeContinuation
+warning: src/Lib/ClassField/HeckeL/HeckeContinuation.lean:79:23: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+✔ [9257/9843] Built Lib.ClassField.GaloisCohomology.CupProduct (4.6s)
+⚠ [9260/9843] Built Lib.Adelic.Cartan.ProjectiveModules (14s)
+warning: src/Lib/Adelic/Cartan/ProjectiveModules.lean:67:27: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+warning: src/Lib/Adelic/Cartan/ProjectiveModules.lean:105:58: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9261/9843] Built Lib.General.Geometry.TensorPowers (5.6s)
+ℹ [9263/9843] Built Lib.General.LinearAlgebra.PartnerAlgebra (4.4s)
+info: src/Lib/General/LinearAlgebra/PartnerAlgebra.lean:87:18: Try these:
+  [apply] [grind =] for pattern: [@Units.val #1 #0 (@OfNat.ofNat (Units _ _) `[1] _)]
+  [apply] [grind =_] for pattern: [@OfNat.ofNat #1 `[1] _]
+  [apply] [grind! .] for pattern: [@OfNat.ofNat (Units #1 #0) `[1] _]
+info: src/Lib/General/LinearAlgebra/PartnerAlgebra.lean:87:18: Try this:
+  [apply] [grind =] for pattern: [@det #4 #3 #2 #1 #0 (@OfNat.ofNat _ `[1] _)]
+info: src/Lib/General/LinearAlgebra/PartnerAlgebra.lean:87:18: Try these:
+  [apply] [grind =] for pattern: [@Units.val _ _ (@Inv.inv (Units _ _) _ #0)]
+  [apply] [grind =_] for pattern: [@Inv.inv _ _ (@Units.val _ _ #0)]
+  [apply] [grind! .] for pattern: [@Inv.inv (Units _ _) _ #0]
+info: src/Lib/General/LinearAlgebra/PartnerAlgebra.lean:87:18: Try these:
+  [apply] [grind .] for pattern: [@IsUnit #4 _ (@det #5 #2 #3 _ #1 (@Units.val _ _ #0))]
+  [apply] [grind! .] for pattern: [@det #5 #2 #3 #4 #1 (@Units.val _ _ #0)]
+info: src/Lib/General/LinearAlgebra/PartnerAlgebra.lean:87:18: Try these:
+  [apply] [grind .] for pattern: [@Membership.mem #4 #5 _ #0 (@OfNat.ofNat _ `[1] _)]
+  [apply] [grind =>] for pattern: [OneMemClass #5 #4 #3 #2, @Membership.mem _ _ _ #0 (@OfNat.ofNat _ `[1] _)]
+info: src/Lib/General/LinearAlgebra/PartnerAlgebra.lean:87:18: Try these:
+  [apply] [grind
+    =] for pattern: [@HMul.hMul _ _ _ _ (@submatrix #5 #4 _ _ #7 (@Units.val _ _ (@Inv.inv (Units _ _) _ #0)) (@Function.comp _ (Sum _ #6) _ (@DFunLike.coe (Equiv (Sum _ _) _) (Sum _ _) _ _ #1) (@Sum.inl _ _)) (@id _)) (@submatrix _ _ _ _ _ (@Units.val _ _ #0) (@id _) (@Function.comp _ (Sum _ _) _ (@DFunLike.coe (Equiv (Sum _ _) _) (Sum _ _) _ _ #1) (@Sum.inl _ _)))]
+  [apply] [grind
+    .] for pattern: [@submatrix #5 #4 _ _ #7 (@Units.val _ _ (@Inv.inv (Units _ _) _ #0)) (@Function.comp _ (Sum _ #6) _ (@DFunLike.coe (Equiv (Sum _ _) _) (Sum _ _) _ _ #1) (@Sum.inl _ _)) (@id _)]
+info: src/Lib/General/LinearAlgebra/PartnerAlgebra.lean:87:18: Try these:
+  [apply] [grind
+    =] for pattern: [@HMul.hMul _ _ _ _ (@submatrix #8 _ _ #9 #11 (@Units.val _ _ #2) (@id _) (@Function.comp _ (Sum _ #10) _ (@DFunLike.coe (Equiv (Sum _ _) _) (Sum _ _) _ _ #3) (@Sum.inl _ _))) (@HMul.hMul _ _ _ _ (@submatrix _ _ _ _ _ (@Units.val _ _ (@Inv.inv (Units _ _) _ #2)) (@Function.comp _ (Sum _ _) _ (@DFunLike.coe (Equiv (Sum _ _) _) (Sum _ _) _ _ #3) (@Sum.inl _ _)) (@id _)) #4)]
+  [apply] [grind
+    →] for pattern: [@HMul.hMul _ _ _ _ (@submatrix #10 #8 _ _ #11 (@Units.val _ _ (@Inv.inv (Units _ _) _ #2)) (@Function.comp _ (Sum #9 _) _ (@DFunLike.coe (Equiv (Sum _ _) _) (Sum _ _) _ _ #3) (@Sum.inr _ _)) (@id _)) #4]
+  [apply] [grind!
+    .] for pattern: [@submatrix #8 _ _ #9 #11 (@Units.val _ _ #2) (@id _) (@Function.comp _ (Sum _ #10) _ (@DFunLike.coe (Equiv (Sum _ _) _) (Sum _ _) _ _ #3) (@Sum.inl _ _)), @HMul.hMul _ _ _ _ (@submatrix _ _ _ _ _ (@Units.val _ _ (@Inv.inv (Units _ _) _ #2)) (@Function.comp _ (Sum _ _) _ (@DFunLike.coe (Equiv (Sum _ _) _) (Sum _ _) _ _ #3) (@Sum.inl _ _)) (@id _)) #4]
+info: src/Lib/General/LinearAlgebra/PartnerAlgebra.lean:87:18: Try these:
+  [apply] [grind
+    =] for pattern: [@HMul.hMul _ _ _ _ (@submatrix #6 #4 _ _ #7 (@Units.val _ _ (@Inv.inv (Units _ _) _ #0)) (@Function.comp _ (Sum #5 _) _ (@DFunLike.coe (Equiv (Sum _ _) _) (Sum _ _) _ _ #1) (@Sum.inr _ _)) (@id _)) (@submatrix _ _ _ _ _ (@Units.val _ _ #0) (@id _) (@Function.comp _ (Sum _ _) _ (@DFunLike.coe (Equiv (Sum _ _) _) (Sum _ _) _ _ #1) (@Sum.inl _ _)))]
+  [apply] [grind
+    .] for pattern: [@submatrix #6 #4 _ _ #7 (@Units.val _ _ (@Inv.inv (Units _ _) _ #0)) (@Function.comp _ (Sum #5 _) _ (@DFunLike.coe (Equiv (Sum _ _) _) (Sum _ _) _ _ #1) (@Sum.inr _ _)) (@id _)]
+info: src/Lib/General/LinearAlgebra/PartnerAlgebra.lean:87:18: Try these:
+  [apply] [grind
+    .] for pattern: [@IsPrimitiveMatrix #9 #6 #7 #5 #4 #3 (@submatrix _ _ _ _ _ (@Units.val _ _ #1) (@id _) (@Function.comp _ (Sum _ #8) _ (@DFunLike.coe (Equiv (Sum _ _) _) (Sum _ _) _ _ #2) (@Sum.inl _ _)))]
+  [apply] [grind
+    =>] for pattern: [@Membership.mem (Units _ _) (Subgroup (Units _ _) _) _ (@intGL #9 #5 #6 #4 #3) #1, @IsPrimitiveMatrix _ _ #7 _ _ #3 (@submatrix _ _ _ _ _ (@Units.val _ _ #1) (@id _) (@Function.comp _ (Sum _ #8) _ (@DFunLike.coe (Equiv (Sum _ _) _) (Sum _ _) _ _ #2) (@Sum.inl _ _)))]
+  [apply] [grind!
+    =>] for pattern: [@Membership.mem (Units _ _) (Subgroup (Units _ _) _) _ (@intGL #9 #5 #6 #4 #3) #1, @DFunLike.coe (Equiv (Sum #7 #8) _) (Sum _ _) _ _ #2]
+info: src/Lib/General/LinearAlgebra/PartnerAlgebra.lean:87:18: Try this:
+  [apply] [grind =] for pattern: [@IsPrimitiveMatrix #3 #5 _ #2 #4 #1 #0]
+ℹ [9269/9843] Built Lib.Weil.MixedModel.RapidSections (13s)
+info: src/Lib/Weil/MixedModel/RapidSections.lean:75:71: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9272/9843] Replayed Lib.CM.LocalHeight.IntegralParameter
+warning: src/Lib/CM/LocalHeight/IntegralParameter.lean:141:45: `mul_lt_one_of_nonneg_of_lt_one_right` has been deprecated: No replacement, use constituent lemmas from proof.
+info: src/Lib/CM/LocalHeight/IntegralParameter.lean:212:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: src/Lib/CM/LocalHeight/IntegralParameter.lean:210:10: This simp argument is unused:
+  (naiveHeight_spec ..).1.ne'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [field, ← (naiveHeight_spec ..).2.1, pow_right_comm _ N, ← norm_pow, ← norm_mul, ← map_pow, ← map_mul,
+    ← Complex.exp_nsmul, ← Complex.exp_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [9278/9843] Built Lib.Adelic.Reduction.MinkowskiSecond (12s)
+info: src/Lib/Adelic/Reduction/MinkowskiSecond.lean:182:13: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9279/9843] Built Lib.ClassField.GaloisCohomology.SylowReduction (6.3s)
+ℹ [9281/9843] Built Lib.ClassField.GreenbergWiles.ExtendCharacter (12s)
+info: src/Lib/ClassField/GreenbergWiles/ExtendCharacter.lean:33:75: Try this:
+  [apply] ring_nf!
+  
+  The `ring!` tactic failed to close the goal. Use `ring_nf!` to obtain a normal form.
+    
+  Note that `ring!` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9283/9843] Replayed Lib.DiscreteSeries.Rigidity.CasimirGrowth
+warning: src/Lib/DiscreteSeries/Rigidity/CasimirGrowth.lean:61:67: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+⚠ [9285/9843] Replayed Lib.DiscreteSeries.Theta.FischerDecomposition
+warning: src/Lib/DiscreteSeries/Theta/FischerDecomposition.lean:84:17: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9286/9843] Replayed Lib.GLn.SchurModule.Hook
+warning: src/Lib/GLn/SchurModule/Hook.lean:90:44: This simp argument is unused:
+  coeff_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [Subtype.ext_iff, rename_bind₁]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9288/9843] Built Lib.Shimura.AbelianScheme.KernelRing (5.0s)
+✖ [9290/9843] Building Lib.Weil.Fock.FockHarmonicCoeff (20s)
+trace: .> LEAN_PATH=/home/arbi/grh-simplify/grh-compact/.lake/packages/Cli/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/batteries/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/Qq/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/aesop/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/importGraph/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/plausible/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/mathlib/.lake/build/lib/lean:/tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean /home/arbi/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean --tstack=400000 /tmp/grh-compact-clean.dTUU3d/src/Lib/Weil/Fock/FockHarmonicCoeff.lean -o /tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean/Lib/Weil/Fock/FockHarmonicCoeff.olean -i /tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean/Lib/Weil/Fock/FockHarmonicCoeff.ilean -c /tmp/grh-compact-clean.dTUU3d/.lake/build/ir/Lib/Weil/Fock/FockHarmonicCoeff.c --setup /tmp/grh-compact-clean.dTUU3d/.lake/build/ir/Lib/Weil/Fock/FockHarmonicCoeff.setup.json --json
+info: src/Lib/Weil/Fock/FockHarmonicCoeff.lean:34:79: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: src/Lib/Weil/Fock/FockHarmonicCoeff.lean:39:82: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+error: src/Lib/Weil/Fock/FockHarmonicCoeff.lean:130:4: `grind` failed
+case grind
+ι : Type
+inst : Fintype ι
+ε : ι → ℤˣ
+u : ↥(USign ε)
+h : ¬↑0 0 = 0
+val : GL ι ℂ
+property : val ∈ U (signMatrix ε)
+h_1 : ⟨val, ⋯⟩ = u
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] ¬↑0 0 = 0
+    [prop] ↑0 ∈ modelSubmodule (realHeis ε)
+    [prop] ↑u ∈ U (signMatrix ε)
+    [prop] val ∈ U (signMatrix ε)
+    [prop] ⟨val, ⋯⟩ = u
+  [eqc] True propositions
+    [prop] val ∈ U (signMatrix ε)
+    [prop] ↑u ∈ U (signMatrix ε)
+    [prop] SecondCountableTopology (ι → ℂ)
+    [prop] BorelSpace (ι → ℂ)
+    [prop] IsTopologicalAddGroup (ι → ℂ)
+    [prop] ↑0 ∈ modelSubmodule (realHeis ε)
+    [prop] (realHeis ε).IsVacuum (realMeasure ι) realVac
+  [eqc] False propositions
+    [prop] ↑0 0 = 0
+  [eqc] Equivalence classes
+    [eqc] {u, ⟨val, ⋯⟩, ⟨↑u, ⋯⟩}
+    [eqc] {val, ↑u}
+      [eqc] {↑⟨↑u, ⋯⟩}
+  [cases] Case analyses
+    [cases] [1/1]: u
+      [cases] source: Initial goal
+  [ematch] E-matching patterns
+    [thm] Inclusion.IntervalDyadicReal.mem_iff_mem_map: [@Membership.mem `[ℝ] `[Inclusion.Interval
+           Dyadic] `[Inclusion.instMembershipOfToSet] #0 #1]
+    [thm] Subtype.property: [@Subtype.val #2 #1 #0]
+    [thm] _root_.pderiv_comm: [@DFunLike.coe (Derivation #5 (AddMonoidAlgebra _ (Finsupp #3 `[ℕ] `[Nat.instMulZeroClass.toZero]) _) (AddMonoidAlgebra _ (Finsupp _ `[ℕ] `[Nat.instMulZeroClass.toZero]) _) _ _ _ _ _ _) (AddMonoidAlgebra _ (Finsupp _ `[ℕ] `[Nat.instMulZeroClass.toZero]) _) _ _ (@pderiv _ _ _ #2) (@DFunLike.coe (Derivation _ (AddMonoidAlgebra _ (Finsupp _ `[ℕ] `[Nat.instMulZeroClass.toZero]) _) (AddMonoidAlgebra _ (Finsupp _ `[ℕ] `[Nat.instMulZeroClass.toZero]) _) _ _ _ _ _ _) (AddMonoidAlgebra _ (Finsupp _ `[ℕ] `[Nat.instMulZeroClass.toZero]) _) _ _ (@pderiv _ _ _ #1) #0)]
+    [thm] Multiset.notMem_zero: [@Membership.mem #1 _ _ (@OfNat.ofNat _ `[0] _) #0]
+    [thm] Set.Icc.mk_zero: [@Subtype.mk #5 _ (@OfNat.ofNat _ `[0] _) #0]
+    [thm] Set.Icc.mk_one: [@Subtype.mk #5 _ (@OfNat.ofNat _ `[1] _) #0]
+    [thm] Set.Ico.mk_zero: [@Subtype.mk #6 _ (@OfNat.ofNat _ `[0] _) #0]
+    [thm] Set.Ioc.mk_one: [@Subtype.mk #6 _ (@OfNat.ofNat _ `[1] _) #0]
+    [thm] Ideal.one_eq_top: [@OfNat.ofNat (Submodule #1 _ #0 _ _) `[1] _]
+[grind] Diagnostics
+  [ematch] E-matching Diagnostics
+    [thm] Theorem Instance Count
+      [thm] Subtype.property ↦ 2
+✔ [9292/9843] Built Lib.Weil.GaussSum.ShearInvariance (8.2s)
+⚠ [9295/9843] Replayed Lib.CM.LocalHeight.IsogenyIntegrality
+warning: src/Lib/CM/LocalHeight/IsogenyIntegrality.lean:78:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+warning: src/Lib/CM/LocalHeight/IsogenyIntegrality.lean:75:14: This simp argument is unused:
+  coeff_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [MvPolynomial.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9297/9843] Replayed Lib.PadicComparison.Descent.TestCover
+warning: src/Lib/PadicComparison/Descent/TestCover.lean:105:60: `CategoryTheory.Limits.Sigma.ι_desc` has been deprecated: Use `CategoryTheory.Limits.Sigma.ι_comp_desc` instead
+
+Hint: Replace the deprecated name:
+  Sigma.ι_c̲o̲m̲p̲_̲desc
+warning: src/Lib/PadicComparison/Descent/TestCover.lean:105:60: `CategoryTheory.Limits.Sigma.ι_desc` has been deprecated: Use `CategoryTheory.Limits.Sigma.ι_comp_desc` instead
+
+Hint: Replace the deprecated name:
+  Sigma.ι_c̲o̲m̲p̲_̲desc
+⚠ [9299/9843] Replayed Lib.Cohomology.Duality.Contraction
+warning: src/Lib/Cohomology/Duality/Contraction.lean:226:40: `CategoryTheory.CategoryOfElements.π` has been deprecated: Use `CategoryTheory.Functor.Elements.π` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.π` to `Functor.Elements.π x`).
+
+Hint: Replace the deprecated name:
+  F̲u̲n̲c̲t̲o̲r̲.̲E̲l̲e̲m̲e̲n̲t̲s̲.̲π
+warning: src/Lib/Cohomology/Duality/Contraction.lean:390:36: `CategoryTheory.CategoryOfElements.π` has been deprecated: Use `CategoryTheory.Functor.Elements.π` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.π` to `Functor.Elements.π x`).
+
+Hint: Replace the deprecated name:
+  F̲u̲n̲c̲t̲o̲r̲.̲E̲l̲e̲m̲e̲n̲t̲s̲.̲π
+warning: src/Lib/Cohomology/Duality/Contraction.lean:387:11: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+warning: src/Lib/Cohomology/Duality/Contraction.lean:422:5: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+warning: src/Lib/Cohomology/Duality/Contraction.lean:429:15: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+warning: src/Lib/Cohomology/Duality/Contraction.lean:487:23: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9300/9843] Replayed Lib.Cohomology.WoodsHole.IsolatedCoincidences
+warning: src/Lib/Cohomology/WoodsHole/IsolatedCoincidences.lean:35:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9301/9843] Built Lib.Weil.Construction.FiniteMultiplier (7.2s)
+warning: src/Lib/Weil/Construction/FiniteMultiplier.lean:108:66: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Lib/Weil/Construction/FiniteMultiplier.lean:136:79: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Lib/Weil/Construction/FiniteMultiplier.lean:152:83: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9302/9843] Built Lib.Weil.MixedModel.AdelicSum (9.4s)
+✔ [9303/9843] Built Lib.Adelic.Reduction.MahlerForms (4.0s)
+✔ [9304/9843] Built Lib.Adelic.Landherr.WeakApprox (10s)
+⚠ [9306/9843] Replayed New.TwistedHecke.Counting
+warning: src/New/TwistedHecke/Counting.lean:81:27: This simp argument is unused:
+  coeff_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [p, polyOfCoeffs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/New/TwistedHecke/Counting.lean:92:10: This simp argument is unused:
+  coeff_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [polyOfCoeffs, univ.sum_mul, ← sum_prod_type'] at hα
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: src/New/TwistedHecke/Counting.lean:232:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9307/9843] Built Lib.Adelic.Unitary.SpaceBasic (6.4s)
+✔ [9308/9843] Built Lib.ClassField.Places.TameInertia (5.6s)
+✔ [9309/9843] Built Lib.Shimura.IntegralModel.GroupBaseChange (5.1s)
+✔ [9310/9843] Built Lib.ClassField.HeckeCharacter.CharacterConjugates (8.2s)
+ℹ [9313/9843] Replayed Lib.DiscreteSeries.Rigidity.AnalyticVectors
+info: src/Lib/DiscreteSeries/Rigidity/AnalyticVectors.lean:32:74: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9315/9843] Built Lib.Adelic.Witt.MaximalCompact (2.5s)
+ℹ [9318/9843] Replayed Lib.GLn.SchurModule.Gram
+info: src/Lib/GLn/SchurModule/Gram.lean:69:2: Try these:
+  [apply] [grind
+    =] for pattern: [@DFunLike.coe (Finsupp (Prod #5 `[ℕ]) `[ℕ] `[Nat.instMulZeroClass.toZero]) (Prod _ `[ℕ]) _ _ (@diagramWeight _ #4 #2 #3) (@Prod.mk _ `[ℕ] #1 #0)]
+  [apply] [grind
+    =_] for pattern: [@HAdd.hAdd `[ℕ] `[ℕ] `[ℕ] `[instHAdd] _ (@DFunLike.coe (Finsupp (Prod #5 `[ℕ]) `[ℕ] `[Nat.instMulZeroClass.toZero]) (Prod _ `[ℕ]) _ _ (@diagramWeight _ #4 #2 #3) (@Prod.mk _ `[ℕ] #1 (#0 + 1)))]
+⚠ [9320/9843] Replayed Lib.DiscreteSeries.Bessel.RealMeasures
+warning: src/Lib/DiscreteSeries/Bessel/RealMeasures.lean:143:52: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Lib/DiscreteSeries/Bessel/RealMeasures.lean:143:52: Unused tactic linter: `fun_prop` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9321/9843] Built Lib.ClassField.GaloisCohomology.CyclicNorm (13s)
+ℹ [9323/9843] Replayed Lib.CM.MainTheorem.ConjugateCurve
+info: src/Lib/CM/MainTheorem/ConjugateCurve.lean:12:29: Try these:
+  [apply] [grind .] for pattern: [@DFunLike.coe #7 #9 _ #4 #2 _, @OfNat.ofNat #8 #1 _]
+  [apply] [grind =>] for pattern: [RingHomClass #7 #9 #8 #6 #5 #4, Nat.AtLeastTwo #1, @DFunLike.coe _ _ _ _ #2 _]
+info: src/Lib/CM/MainTheorem/ConjugateCurve.lean:12:29: Try these:
+  [apply] [grind .] for pattern: [@Membership.mem `[ℂ] `[Subring ℂ] `[SetLike.instMembership] (quadInt #1) (quadGen #1)]
+  [apply] [grind →] for pattern: [PrimeSevenModEight #1]
+  [apply] [grind! .] for pattern: [quadInt #1]
+info: src/Lib/CM/MainTheorem/ConjugateCurve.lean:12:29: Try these:
+  [apply] [grind =] for pattern: [@θ #2 #1 #0, @OfNat.ofNat `[ℂ] `[0] `[Zero.toOfNat0]]
+  [apply] [grind =_] for pattern: [@Membership.mem `[ℂ] `[Submodule ℤ
+    ℂ] `[SetLike.instMembership] (PeriodPair.lattice (@periodPair #2 #1)) (@HAdd.hAdd `[ℂ] `[ℂ] `[ℂ] `[instHAdd] #0 (@t #2 #1))]
+  [apply] [grind .] for pattern: [@θ #2 #1 #0]
+info: src/Lib/CM/MainTheorem/ConjugateCurve.lean:12:29: Try these:
+  [apply] [grind =] for pattern: [@HPow.hPow #5 `[ℕ] _ _ #3 #2, @OfNat.ofNat _ `[0] _]
+  [apply] [grind .] for pattern: [@HPow.hPow #5 `[ℕ] _ _ #3 #2]
+  [apply] [grind =>] for pattern: [IsReduced #5 _ _, @HPow.hPow _ `[ℕ] _ _ #3 #2]
+info: src/Lib/CM/MainTheorem/ConjugateCurve.lean:12:29: Try these:
+  [apply] [grind =] for pattern: [PeriodPair.σ #1 #0, @OfNat.ofNat `[ℂ] `[0] `[Zero.toOfNat0]]
+  [apply] [grind
+    =_] for pattern: [@Membership.mem `[ℂ] `[Submodule ℤ ℂ] `[SetLike.instMembership] (PeriodPair.lattice #1) #0]
+  [apply] [grind .] for pattern: [PeriodPair.σ #1 #0]
+info: src/Lib/CM/MainTheorem/ConjugateCurve.lean:12:29: Try these:
+  [apply] [grind =] for pattern: [@DFunLike.coe #7 #9 _ #3 #1 #0, @OfNat.ofNat #8 `[0] _]
+  [apply] [grind .] for pattern: [@DFunLike.coe #7 #9 _ #3 #1 #0]
+  [apply] [grind =>] for pattern: [Nontrivial #8, MonoidWithZeroHomClass #7 #9 _ _ #5 #3, @DFunLike.coe _ _ _ _ #1 #0]
+info: src/Lib/CM/MainTheorem/ConjugateCurve.lean:12:29: Try these:
+  [apply] [grind .] for pattern: [@Membership.mem `[ℂ] `[Submodule ℤ
+    ℂ] `[SetLike.instMembership] (PeriodPair.lattice (@periodPair #1 #0)) (@HAdd.hAdd `[ℂ] `[ℂ] `[ℂ] `[instHAdd] (@t #1 #0) (@t #1 #0))]
+  [apply] [grind! .] for pattern: [@periodPair #1 #0]
+info: src/Lib/CM/MainTheorem/ConjugateCurve.lean:12:29: Try these:
+  [apply] [grind
+    .] for pattern: [@Membership.mem `[ℂ] `[Submodule ℤ ℂ] `[SetLike.instMembership] (PeriodPair.lattice (@periodPair #1 #0)) (@t #1 #0)]
+  [apply] [grind! .] for pattern: [@periodPair #1 #0]
+info: src/Lib/CM/MainTheorem/ConjugateCurve.lean:12:29: Try these:
+  [apply] [grind =] for pattern: [@Membership.mem #8 #6 _ #5 (@HAdd.hAdd _ _ _ _ #2 #1)]
+  [apply] [grind
+    =>] for pattern: [AddSubgroupClass #6 #8 _ #4, @Membership.mem _ _ _ #5 #2, @Membership.mem _ _ _ #5 (@HAdd.hAdd _ _ _ _ #2 #1)]
+info: src/Lib/CM/MainTheorem/ConjugateCurve.lean:12:29: Try these:
+  [apply] [grind =] for pattern: [@HPow.hPow `[ℂ] `[ℕ] `[ℂ] `[instHPow] (@a₁ #1 #0) `[2]]
+  [apply] [grind
+    =_] for pattern: [@HMul.hMul `[ℂ] `[ℂ] `[ℂ] `[instHMul] `[12] (PeriodPair.weierstrassP (@periodPair #1 #0) (@t #1 #0))]
+  [apply] [grind! .] for pattern: [@a₁ #1 #0]
+info: src/Lib/CM/MainTheorem/ConjugateCurve.lean:12:29: Try these:
+  [apply] [grind =] for pattern: [PeriodPair.g₂ (@periodPair #1 #0)]
+  [apply] [grind
+    =_] for pattern: [@HSub.hSub `[ℂ] `[ℂ] `[ℂ] `[instHSub] (@HMul.hMul `[ℂ] `[ℂ] `[ℂ] `[instHMul] `[12] (@HPow.hPow `[ℂ] `[ℕ] `[ℂ] `[instHPow] (PeriodPair.weierstrassP (@periodPair #1 #0) (@t #1 #0)) `[2])) `[4]]
+  [apply] [grind! .] for pattern: [@periodPair #1 #0]
+info: src/Lib/CM/MainTheorem/ConjugateCurve.lean:12:29: Try this:
+  [apply] [grind .] for pattern: [@LT.lt #4 _ #1 #2]
+info: src/Lib/CM/MainTheorem/ConjugateCurve.lean:39:8: Try these:
+  [apply] [grind
+    =] for pattern: [@DFunLike.coe (AlgEquiv (@Subtype `[ℂ] _) `[ℂ] `[ℂ] _ `[Complex.instSemiring] `[Complex.instSemiring] _ _) `[ℂ] `[fun
+      x ↦
+    ℂ] _ #1 #2]
+  [apply] [grind
+    =>] for pattern: [@Membership.mem `[ℂ] `[Subring ℂ] `[SetLike.instMembership] (quadInt #3) #2, @DFunLike.coe (AlgEquiv (@Subtype `[ℂ] _) `[ℂ] `[ℂ] _ `[Complex.instSemiring] `[Complex.instSemiring] _ _) `[ℂ] `[fun
+      x ↦
+    ℂ] _ #1 #2]
+✔ [9324/9843] Built Lib.General.Geometry.ConstantFunctions (9.6s)
+⚠ [9328/9843] Replayed Lib.Cohomology.ProjectiveLine.LineChernClass
+warning: src/Lib/Cohomology/ProjectiveLine/LineChernClass.lean:138:6: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+✔ [9330/9843] Built New.Exchange.BlockPartners (6.1s)
+✔ [9331/9843] Built Lib.Adelic.Adeles.ExtensionByZero (3.9s)
+✔ [9332/9843] Built Lib.Shimura.IntegralModel.NeatLevel (7.4s)
+ℹ [9334/9843] Replayed New.TwistedHecke.ElementaryDivisors
+info: src/New/TwistedHecke/ElementaryDivisors.lean:27:17: Try these:
+  [apply] [grind .] for pattern: [@Dvd.dvd #6 _ #4 #2, @Dvd.dvd _ _ #4 #3]
+  [apply] [grind →] for pattern: [@Dvd.dvd #6 _ #4 #3, @Dvd.dvd _ _ #3 #2]
+  [apply] [grind <=] for pattern: [@Dvd.dvd #6 _ #4 #2, @Dvd.dvd _ _ #3 #2]
+info: src/New/TwistedHecke/ElementaryDivisors.lean:27:17: Try these:
+  [apply] [grind =] for pattern: [@HPow.hPow #4 `[ℕ] _ _ #2 (@HMul.hMul `[ℕ] `[ℕ] `[ℕ] `[instHMul] #1 #0)]
+  [apply] [grind =_] for pattern: [@HPow.hPow #4 `[ℕ] _ _ (@HPow.hPow _ `[ℕ] _ _ #2 #1) #0]
+info: src/New/TwistedHecke/ElementaryDivisors.lean:27:17: Try these:
+  [apply] [grind .] for pattern: [@HPow.hPow #5 `[ℕ] _ _ #1 #3, @HPow.hPow _ `[ℕ] _ _ #1 #2]
+  [apply] [grind =>] for pattern: [@LE.le `[ℕ] `[instLENat] #3 #2, @HPow.hPow #5 `[ℕ] _ _ #1 #3]
+info: src/New/TwistedHecke/ElementaryDivisors.lean:27:17: Try these:
+  [apply] [grind .] for pattern: [@Dvd.dvd #5 _ #3 (@HMul.hMul _ _ _ _ #0 #2)]
+  [apply] [grind =>] for pattern: [@Dvd.dvd #5 _ #3 #2, @Dvd.dvd _ _ #3 (@HMul.hMul _ _ _ _ #0 #2)]
+  [apply] [grind! =>] for pattern: [@Dvd.dvd #5 _ #3 #2, @HMul.hMul _ _ _ _ #0 #2]
+info: src/New/TwistedHecke/ElementaryDivisors.lean:27:17: Try this:
+  [apply] [grind =] for pattern: [@Dvd.dvd #3 _ #1 #0]
+⚠ [9335/9843] Built Lib.CM.KroneckerLimit.LogTheta (14s)
+warning: src/Lib/CM/KroneckerLimit/LogTheta.lean:81:90: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9336/9843] Built Lib.Shimura.Uniformisation.PeriodLattice (4.2s)
+ℹ [9337/9843] Built Lib.Adelic.Reduction.Defs (17s)
+info: src/Lib/Adelic/Reduction/Defs.lean:58:88: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9338/9843] Built Lib.Weil.Periods.DegreeAndUnipotent (4.9s)
+✔ [9339/9843] Built Lib.Weil.Construction.ThetaFunctional (13s)
+✔ [9341/9843] Built Lib.ClassField.Places.CyclotomicRamification (2.9s)
+⚠ [9344/9843] Built Lib.Adelic.Reduction.FirstMinimum (7.6s)
+warning: src/Lib/Adelic/Reduction/FirstMinimum.lean:58:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+ℹ [9346/9843] Replayed Lib.DiscreteSeries.Holomorphic.HolomorphicExtension
+info: src/Lib/DiscreteSeries/Holomorphic/HolomorphicExtension.lean:31:43: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9350/9843] Built Lib.Shimura.AbelianScheme.TangentCoords (8.7s)
+✔ [9351/9843] Built Lib.General.Algebra.LatticeComplement (11s)
+✔ [9354/9843] Built Lib.ClassField.LocalDuality.RealPlaceSymbols (9.6s)
+⚠ [9355/9843] Replayed Lib.PadicComparison.Duality.MovingKernel
+warning: src/Lib/PadicComparison/Duality/MovingKernel.lean:65:15: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+warning: src/Lib/PadicComparison/Duality/MovingKernel.lean:65:15: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9357/9843] Built Lib.General.Geometry.ProperSchemes (3.4s)
+warning: src/Lib/General/Geometry/ProperSchemes.lean:39:40: This simp argument is unused:
+  lift_fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [prod.hom_ext_iff, lift_snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/General/Geometry/ProperSchemes.lean:39:50: This simp argument is unused:
+  lift_snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [prod.hom_ext_iff, lift_fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9359/9843] Built Lib.Shimura.ThetaGroup.SectionLifts (10s)
+✔ [9360/9843] Built Lib.GaloisRep.Main.HeckeOperatorOfFunction (3.6s)
+⚠ [9361/9843] Built New.Exchange.PartnersMatch (5.4s)
+warning: src/New/Exchange/PartnersMatch.lean:23:63: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9362/9843] Built Lib.General.NumberTheory.FundamentalDomains (5.9s)
+⚠ [9363/9843] Built New.Seesaw.LatticeAndTorsionDefs (4.2s)
+warning: src/New/Seesaw/LatticeAndTorsionDefs.lean:31:24: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+warning: src/New/Seesaw/LatticeAndTorsionDefs.lean:31:24: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+✔ [9364/9843] Built Lib.CM.FormalGroup.FormalHeight (12s)
+✔ [9365/9843] Built Lib.CM.LocalHeight.EulerAdditionFormula (14s)
+✔ [9366/9843] Built Lib.Weil.Construction.PairDefs (8.7s)
+✔ [9367/9843] Built Lib.Weil.MixedModel.HyperbolicSpace (5.9s)
+⚠ [9369/9843] Replayed New.RealPlace.LocalTheorem
+warning: src/New/RealPlace/LocalTheorem.lean:135:54: This simp argument is unused:
+  Φ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [upperPairing, descConv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [9373/9843] Replayed Lib.DiscreteSeries.Theta.JointHarmonicExists
+info: src/Lib/DiscreteSeries/Theta/JointHarmonicExists.lean:36:17: Try this:
+  [apply] [grind .] for pattern: [@Units.val `[ℤ] `[Int.instMonoid] #0]
+info: src/Lib/DiscreteSeries/Theta/JointHarmonicExists.lean:36:17: Try this:
+  [apply] [grind =] for pattern: [@Finset.sum #5 #4 #2 #3 #1]
+info: src/Lib/DiscreteSeries/Theta/JointHarmonicExists.lean:36:17: Try these:
+  [apply] [grind =] for pattern: [@Units.val #3 #2 (@HMul.hMul (Units _ _) (Units _ _) (Units _ _) _ #1 #0)]
+  [apply] [grind =_] for pattern: [@HMul.hMul #3 _ _ _ (@Units.val _ #2 #1) (@Units.val _ _ #0)]
+info: src/Lib/DiscreteSeries/Theta/JointHarmonicExists.lean:36:17: Try these:
+  [apply] [grind =] for pattern: [@Units.val #3 #2 (@Neg.neg (Units _ _) _ #0)]
+  [apply] [grind =_] for pattern: [@Neg.neg #3 _ (@Units.val _ #2 #0)]
+  [apply] [grind! .] for pattern: [@Neg.neg (Units #3 #2) _ #0]
+✔ [9374/9843] Built Lib.Weil.Periods.FiniteBesselGroup (14s)
+⚠ [9376/9843] Replayed Lib.GLn.Branching.Branching
+warning: src/Lib/GLn/Branching/Branching.lean:81:66: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Lib/GLn/Branching/Branching.lean:91:56: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9377/9843] Replayed Lib.DiscreteSeries.Bruhat.ComplexFloorMeasure
+warning: src/Lib/DiscreteSeries/Bruhat/ComplexFloorMeasure.lean:32:75: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: src/Lib/DiscreteSeries/Bruhat/ComplexFloorMeasure.lean:52:70: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9378/9843] Built Lib.Adelic.Transference.MassBasic (9.7s)
+warning: src/Lib/Adelic/Transference/MassBasic.lean:157:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+✔ [9379/9843] Built Lib.PadicHodge.TateSen.NearOne (11s)
+⚠ [9380/9843] Replayed Lib.PadicComparison.Descent.AlmostAcyclic
+warning: src/Lib/PadicComparison/Descent/AlmostAcyclic.lean:27:59: syntax 'Lean.Parser.Tactic.rwaAtLegacyLocation' has been deprecated: use `rw [...] at ... <;> assumption` instead
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9381/9843] Replayed Lib.PadicComparison.HodgeTate.HodgeTatePairs
+warning: src/Lib/PadicComparison/HodgeTate/HodgeTatePairs.lean:81:26: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9383/9843] Built Lib.Shimura.Uniformisation.HolomorphicFamily (9.2s)
+⚠ [9385/9843] Replayed New.Heights.OneDeterminant
+warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/Heights/OneDeterminant.lean:51:4: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+ℹ [9386/9843] Built Lib.SiegelWeil.Mass.TorusMajorant (6.9s)
+info: src/Lib/SiegelWeil/Mass/TorusMajorant.lean:105:69: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9388/9843] Built Lib.General.Geometry.ProperAtlas (4.2s)
+⚠ [9389/9843] Built Lib.ClassField.Local.ArtinMapAtPlace (12s)
+warning: src/Lib/ClassField/Local/ArtinMapAtPlace.lean:272:50: This simp argument is unused:
+  exp_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [-inv_exp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9390/9843] Built Lib.Cohomology.ProperBaseChange.FieldExtension (8.9s)
+ℹ [9391/9843] Built Lib.LocalGL.Iwahori.IwahoriInjective (9.2s)
+info: src/Lib/LocalGL/Iwahori/IwahoriInjective.lean:20:2: Try this:
+  [apply] [grind
+    =] for pattern: [@Membership.mem (Units _ _) (Subgroup (Units _ _) _) _ (@blockParahoric #5 #4 #3 #2 #0) #1]
+✔ [9392/9843] Built Lib.ClassField.HeckeCharacter.SplittingCharOnU1 (4.2s)
+✔ [9393/9843] Built New.Exchange.StableSpaces (10s)
+✔ [9396/9843] Built Lib.General.LinearAlgebra.BlockMatrices (3.0s)
+⚠ [9397/9843] Replayed New.RealPlace.GramSectionBounds
+warning: src/New/RealPlace/GramSectionBounds.lean:74:35: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: src/New/RealPlace/GramSectionBounds.lean:110:54: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9398/9843] Built Lib.Weil.Construction.DataProduct (8.1s)
+✔ [9408/9843] Built New.Filling.Setup (6.5s)
+✔ [9409/9843] Built Lib.Weil.Periods.DegreeOfT (8.8s)
+✔ [9410/9843] Built Lib.Adelic.CuspForms.Definite (4.9s)
+⚠ [9411/9843] Replayed Lib.PadicComparison.Primitive.TiltedTheory
+warning: src/Lib/PadicComparison/Primitive/TiltedTheory.lean:66:4: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+warning: src/Lib/PadicComparison/Primitive/TiltedTheory.lean:75:50: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+✔ [9414/9843] Built Lib.PadicHodge.TateSen.DeRhamFiltration (4.2s)
+✔ [9415/9843] Built New.Curve.FormalParameter (29s)
+✔ [9416/9843] Built Lib.General.Geometry.SeparatingPoints (4.4s)
+✔ [9417/9843] Built Lib.General.Geometry.ChartedSchemes (2.3s)
+✔ [9418/9843] Built Lib.Cohomology.PointClass.HomogeneousCoords (10s)
+✔ [9419/9843] Built Lib.Adelic.Adeles.FinitePlaceDensity (14s)
+✔ [9420/9843] Built Lib.ClassField.Places.SelmerDefs (3.2s)
+⚠ [9421/9843] Built Lib.LocalGL.Shintani.LabelCharacters (16s)
+warning: src/Lib/LocalGL/Shintani/LabelCharacters.lean:400:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+✔ [9422/9843] Built Lib.GaloisRep.LocalGlobal.TameExponent (5.4s)
+✔ [9423/9843] Built Lib.ClassField.Global.AlbertBrauerHasseNoether (10s)
+✔ [9424/9843] Built Lib.Cohomology.ProperBaseChange.PointwiseTests (7.1s)
+✔ [9425/9843] Built Lib.ClassField.HeckeL.AutCharLFunction (4.4s)
+✔ [9429/9843] Built New.Rows.PartnerCut (3.0s)
+✔ [9431/9843] Built Lib.LocalGL.Iwahori.SortedExponents (16s)
+✔ [9433/9843] Built Lib.LocalGL.Iwahori.HeckeCounts (17s)
+✔ [9434/9843] Built New.Filling.LevelBridge (9.4s)
+✔ [9435/9843] Built Lib.GLn.Dual.ClassSum (12s)
+✔ [9436/9843] Built Lib.General.Groups.IndexOfProduct (2.5s)
+⚠ [9439/9843] Built Lib.Adelic.CuspForms.ClassReps (20s)
+warning: src/Lib/Adelic/CuspForms/ClassReps.lean:64:2: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+✔ [9440/9843] Built Lib.PadicHodge.PeriodRings.FundamentalKernel (3.5s)
+⚠ [9441/9843] Built New.Seesaw.EqualLinesOrbit (9.6s)
+warning: src/New/Seesaw/EqualLinesOrbit.lean:97:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9442/9843] Built New.Curve.KatzDivisibility (10s)
+info: src/New/Curve/KatzDivisibility.lean:30:19: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: src/New/Curve/KatzDivisibility.lean:40:29: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+info: src/New/Curve/KatzDivisibility.lean:42:83: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: src/New/Curve/KatzDivisibility.lean:42:83: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9443/9843] Built Lib.General.Geometry.SmoothnessCriterion (12s)
+warning: src/Lib/General/Geometry/SmoothnessCriterion.lean:41:81: `MvPolynomial.eval₂AlgHom` has been deprecated: Use `MvPolynomial.aeval` instead
+
+Hint: Replace the deprecated name:
+  a̲eval₂̵A̵l̵g̵H̵o̵m̵
+✔ [9444/9843] Built Lib.PadicHodge.WachKisin.HodgeFrame (15s)
+⚠ [9445/9843] Built Lib.Shimura.AbelianScheme.Specialisation (4.4s)
+warning: src/Lib/Shimura/AbelianScheme/Specialisation.lean:52:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+✔ [9446/9843] Built Lib.Cohomology.Hodge.DepthVanishing (12s)
+✔ [9447/9843] Built Lib.PadicComparison.Crystalline.CrystallineEtale (12s)
+✔ [9448/9843] Built Lib.General.NumberTheory.Valuation (3.9s)
+✔ [9449/9843] Built New.Selmer.BlocksAndCocycles (7.0s)
+✔ [9450/9843] Built New.Filling.StandardLevel (23s)
+✔ [9451/9843] Built Lib.ClassField.Global.ArtinReciprocity (6.0s)
+✔ [9454/9843] Built Lib.LocalGL.Green.LabelIdempotents (12s)
+⚠ [9456/9843] Replayed New.RealPlace.CellNeighbourhood
+warning: src/New/RealPlace/CellNeighbourhood.lean:113:37: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: src/New/RealPlace/CellNeighbourhood.lean:150:63: Try this:
+  [apply] field_simp
+info: src/New/RealPlace/CellNeighbourhood.lean:163:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9457/9843] Built Lib.Weil.Unramified.UniformiserScalar (2.2s)
+✔ [9461/9843] Built New.Filling.CrudeBoundDefs (5.1s)
+✔ [9462/9843] Built Lib.Cohomology.Kunneth.LerayHirschBasis (11s)
+✔ [9463/9843] Built Lib.PadicHodge.WachKisin.ChartScalars (9.2s)
+⚠ [9464/9843] Built Lib.GaloisRep.BaseChange.ParahoricColumns (14s)
+warning: src/Lib/GaloisRep/BaseChange/ParahoricColumns.lean:152:30: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9465/9843] Built Lib.PadicHodge.Crystalline.HodgeTateFrame (9.9s)
+warning: src/Lib/PadicHodge/Crystalline/HodgeTateFrame.lean:86:89: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: src/Lib/PadicHodge/Crystalline/HodgeTateFrame.lean:86:89: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9466/9843] Built Lib.Shimura.ThetaGroup.ThetaStructure (11s)
+✔ [9467/9843] Built Lib.PadicComparison.ToricTower.CrystallineLines (13s)
+✔ [9468/9843] Built Lib.Cohomology.Hodge.Kunneth (16s)
+✔ [9469/9843] Built Lib.General.Groups.ResidualIrreducibility (8.8s)
+✔ [9470/9843] Built New.Selmer.RootsOfUnityPoints (20s)
+✔ [9471/9843] Built Lib.ClassField.Global.NormTheorems (5.2s)
+✔ [9472/9843] Built New.Filling.TopFloor (14s)
+⚠ [9475/9843] Replayed Lib.DiscreteSeries.Rigidity.KernelFixes
+warning: src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean:142:45: `Submodule.coe_norm` does not have the `[simp]` attribute
+warning: src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean:176:78: `Submodule.coe_norm` has been deprecated: use `norm_coe`
+warning: src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean:176:78: This simp argument is unused:
+  coe_norm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [*, word]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [9477/9843] Replayed Lib.DiscreteSeries.FlenstedJensen.TailBounds
+info: src/Lib/DiscreteSeries/FlenstedJensen/TailBounds.lean:42:59: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: src/Lib/DiscreteSeries/FlenstedJensen/TailBounds.lean:66:2: Try this:
+  [apply] field_simp
+✔ [9478/9843] Built Lib.General.Groups.CentralConvolution (2.9s)
+✔ [9480/9843] Built New.Selmer.RibetFirstOrder (26s)
+✔ [9481/9843] Built New.Filling.StableCells (6.8s)
+✔ [9482/9843] Built New.Filling.LatticeChart (7.3s)
+⚠ [9483/9843] Built Lib.LocalGL.Shintani.ShintaniLifting (17s)
+warning: src/Lib/LocalGL/Shintani/ShintaniLifting.lean:95:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+✔ [9484/9843] Built Lib.LocalGL.Iwahori.HeckeOnLineStabiliser (7.8s)
+✔ [9485/9843] Built Lib.PadicHodge.WachKisin.PeriodMatrixBasis (13s)
+✔ [9486/9843] Built Lib.PadicHodge.Limit.LimitDefs (2.7s)
+✔ [9487/9843] Built Lib.GaloisRep.HodgeTateCocharacter.HodgeTateCocharacter (3.9s)
+✔ [9488/9843] Built Lib.General.Geometry.SerreSaturation (9.2s)
+⚠ [9489/9843] Built Lib.Cohomology.ProjectiveLine.NormalizationPullback (32s)
+warning: src/Lib/Cohomology/ProjectiveLine/NormalizationPullback.lean:503:22: macro 'Lean.Parser.Term.paren' (expanded from 'lemma') produces deprecated syntax 'Mathlib.Tactic.Peel.peel': use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9490/9843] Built Lib.Shimura.Uniformisation.UniformisationExists (22s)
+warning: src/Lib/Shimura/Uniformisation/UniformisationExists.lean:91:63: This simp argument is unused:
+  Limits.pullback.lift_fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9491/9843] Built Lib.Cohomology.Hodge.GrothendieckSymbol (16s)
+⚠ [9492/9843] Built Lib.ClassField.Global.CMNorms (8.6s)
+warning: src/Lib/ClassField/Global/CMNorms.lean:78:57: This simp argument is unused:
+  prod_ne_zero_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [f, upsilon_toAdele, υ_star, field, prod_pos, ← artinMap_locIdele]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [9494/9843] Built New.Trace.BadShare (13s)
+info: src/New/Trace/BadShare.lean:103:60: Try this:
+  [apply] field_simp
+ℹ [9495/9843] Replayed New.RealPlace.SobolevCell
+info: src/New/RealPlace/SobolevCell.lean:134:10: Try this:
+  [apply] field_simp
+⚠ [9497/9843] Built Lib.ClassField.Chebotarev.FrobeniusFilter (15s)
+warning: src/Lib/ClassField/Chebotarev/FrobeniusFilter.lean:54:4: macro 'Lean.Parser.Term.paren' (expanded from 'Lean.Parser.Term.anonymousCtor') produces deprecated syntax 'Mathlib.Tactic.Peel.peel': use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+✔ [9500/9843] Built New.Seesaw.StandardLatticeLevel (9.1s)
+✔ [9501/9843] Built New.Filling.GramLiouville (5.6s)
+✔ [9502/9843] Built Lib.LocalGL.Iwahori.ExponentOfLabel (10s)
+✔ [9503/9843] Built Lib.PadicComparison.Crystalline.CrystallineClasses (61s)
+✔ [9504/9843] Built Lib.Adelic.CuspForms.RealConvolution (29s)
+✔ [9505/9843] Built Lib.GaloisRep.LocalGlobal.ParahoricTypeLabel (7.2s)
+ℹ [9506/9843] Built New.Patching.OnePrime (7.0s)
+info: src/New/Patching/OnePrime.lean:114:38: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: src/New/Patching/OnePrime.lean:114:38: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: src/New/Patching/OnePrime.lean:114:38: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: src/New/Patching/OnePrime.lean:114:38: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9507/9843] Built Lib.PadicHodge.WachKisin.KummerChartExists (9.4s)
+ℹ [9508/9843] Built Lib.LocalGL.Tadic.ChainLemma (15s)
+info: src/Lib/LocalGL/Tadic/ChainLemma.lean:174:2: Try this:
+  [apply] field_simp [(hB.1 x h0).ne']
+info: src/Lib/LocalGL/Tadic/ChainLemma.lean:175:89: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9509/9843] Built Lib.PadicHodge.WachKisin.PeriodMatrixFrame (14s)
+✔ [9510/9843] Built Lib.PadicHodge.Crystalline.Jumps (12s)
+✔ [9511/9843] Built Lib.PadicComparison.CrystallineFrobenius.DenseRelation (12s)
+✔ [9512/9843] Built Lib.Cohomology.SmoothBaseChange.SmoothBaseChange (13s)
+⚠ [9513/9843] Built Lib.Cohomology.Hodge.PointClass (12s)
+warning: src/Lib/Cohomology/Hodge/PointClass.lean:42:42: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: src/Lib/Cohomology/Hodge/PointClass.lean:116:24: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+✖ [9514/9843] Building Lib.Shimura.ThetaModuli.FlatClosure (15s)
+trace: .> LEAN_PATH=/home/arbi/grh-simplify/grh-compact/.lake/packages/Cli/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/batteries/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/Qq/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/aesop/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/importGraph/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/plausible/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/mathlib/.lake/build/lib/lean:/tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean /home/arbi/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean --tstack=400000 /tmp/grh-compact-clean.dTUU3d/src/Lib/Shimura/ThetaModuli/FlatClosure.lean -o /tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean/Lib/Shimura/ThetaModuli/FlatClosure.olean -i /tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean/Lib/Shimura/ThetaModuli/FlatClosure.ilean -c /tmp/grh-compact-clean.dTUU3d/.lake/build/ir/Lib/Shimura/ThetaModuli/FlatClosure.c --setup /tmp/grh-compact-clean.dTUU3d/.lake/build/ir/Lib/Shimura/ThetaModuli/FlatClosure.setup.json --json
+error: src/Lib/Shimura/ThetaModuli/FlatClosure.lean:70:95: unsolved goals
+case refine_9
+Z : Scheme
+J : Type
+Q : Type u_1
+X : Type
+M : LineBundle Z J
+inst✝¹ : Fintype J
+inst✝ : Fintype Q
+ξ : X → (Spec ↧ℂ ⟶ Z)
+w : Bool → X → J → ℂ
+sep : IsSeparatingFamily ξ
+h :
+  ∀ (b : Bool) (j : J) (s : ↥Z),
+    ∃ U, s ∈ U ∧ ∃ e c, c.IsRegularOn U ∧ ∀ (a : X), LandsIn (ξ a) U → c (↧ℂ) (ξ a) * ∑ q, w (!b) a (e q) = w b a j
+U : J → ↥Z → Z.Opens
+h✝¹ : ∀ (j : J) (s : ↥Z), s ∈ U j s
+e : J → ↥Z → Q → J
+c : J → ↥Z → PointFn Z
+σ : J → J × (J → ↥Z) → PointFn Z := fun j k ↦ c j (k.2 j) * ∑ q, M.transition k.1 (e j (k.2 j) q)
+f : Z ⟶ ProjSpace J
+hM :
+  (∀ (i j : J),
+      (∀ ⦃A B : CommRingCat⦄ (φ : A ⟶ B) (t : Spec A ⟶ Z),
+          LandsIn t (M.opens i) →
+            M.transition i j B (Spec.map φ ≫ t) = (ConcreteCategory.hom φ) (M.transition i j A t)) ∧
+        ∀ (A : CommRingCat) (t : Spec A ⟶ Z), ¬LandsIn t (M.opens i) → M.transition i j A t = 0) ∧
+    ∀ {i : J} {A : CommRingCat} {t : Spec A ⟶ Z},
+      LandsIn t (M.opens i) →
+        ∀ (j : J),
+          (LandsIn t (M.opens j) ↔ IsUnit (M.transition i j A t)) ∧
+            ∀ (k : J),
+              IsUnit (M.transition i j A t) →
+                M.transition j k A t = M.transition i k A t * Ring.inverse (M.transition i j A t)
+blk :
+  ∀ (a : X) (j : J),
+    (LandsIn (ξ a) (M.opens j) ↔ ¬w false a j = 0) ∧
+      ∀ (k : J), ¬w false a j = 0 → M.transition j k (↧ℂ) (ξ a) = w false a k * (w false a j)⁻¹
+h✝ :
+  ∀ (j : J) (s : ↥Z) ⦃A B : CommRingCat⦄ (φ : A ⟶ B) (t : Spec A ⟶ Z),
+    LandsIn t (U j s) → c j s B (Spec.map φ ≫ t) = (ConcreteCategory.hom φ) (c j s A t)
+a✝ : ∀ (j : J) (s : ↥Z) (a : X), LandsIn (ξ a) (U j s) → c j s (↧ℂ) (ξ a) * ∑ x, w false a (e j s x) = w true a j
+r :
+  (M.mul
+          (LineBundle.pi
+            (fun x ↦
+              { opens := U x, transition := 1, cover := ⋯, regular := ⋯, transition_self := ⋯, transition_trans := ⋯ })
+            ∅)).picClass =
+      ((ProjSpace.hyperplaneBundle J).pull f).picClass ∧
+    ∀ (a : J) (b : J → ↥Z) (A : CommRingCat) (t : Spec A ⟶ Z),
+      LandsIn t (M.opens a) →
+        (∀ (a : J), LandsIn t (U a (b a))) →
+          ∀ (j : J),
+            (LandsIn (t ≫ f) ((ProjSpace.hyperplaneBundle J).opens j) ↔
+                IsUnit (c j (b j) A t) ∧ IsUnit (∑ x, M.transition a (e j (b j) x) A t)) ∧
+              ∀ (k : J),
+                IsUnit (c j (b j) A t) →
+                  IsUnit (∑ x, M.transition a (e j (b j) x) A t) →
+                    (ProjSpace.hyperplaneBundle J).transition j k A (t ≫ f) =
+                      (c k (b k) A t * ∑ x, M.transition a (e k (b k) x) A t) *
+                        Ring.inverse (c j (b j) A t * ∑ x, M.transition a (e j (b j) x) A t)
+⊢ ((ProjSpace.hyperplaneBundle J).pull f).picClass = M.picClass
+warning: src/Lib/Shimura/ThetaModuli/FlatClosure.lean:147:16: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9515/9843] Built Lib.Shimura.AbelianScheme.ThetaFamily (28s)
+warning: src/Lib/Shimura/AbelianScheme/ThetaFamily.lean:40:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+warning: src/Lib/Shimura/AbelianScheme/ThetaFamily.lean:306:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9516/9843] Built Lib.LocalGL.TraceFormula.ChangingSigns (11s)
+info: src/Lib/LocalGL/TraceFormula/ChangingSigns.lean:98:17: Try this:
+  [apply] [grind =] for pattern: [@Membership.mem #3 _ _ (@Multiset.map #4 _ #2 #0) #1]
+info: src/Lib/LocalGL/TraceFormula/ChangingSigns.lean:98:17: Try these:
+  [apply] [grind
+    =] for pattern: [@roots `[ℂ] `[Complex.commRing] _ (@Polynomial.map #3 `[ℂ] _ `[Complex.instSemiring] (@star (RingHom _ `[ℂ] _ `[Complex.instSemiring.toNonAssocSemiring]) _ #0) #1)]
+  [apply] [grind
+    =_] for pattern: [@Multiset.map `[ℂ] `[ℂ] `[star] (@roots `[ℂ] `[Complex.commRing] _ (@Polynomial.map #3 `[ℂ] _ `[Complex.instSemiring] #0 #1))]
+  [apply] [grind!
+    .] for pattern: [@Polynomial.map #3 `[ℂ] _ `[Complex.instSemiring] (@star (RingHom _ `[ℂ] _ `[Complex.instSemiring.toNonAssocSemiring]) _ #0) #1]
+info: src/Lib/LocalGL/TraceFormula/ChangingSigns.lean:98:17: Try these:
+  [apply] [grind =] for pattern: [@star #2 _ (@star _ _ #0)]
+  [apply] [grind! .] for pattern: [@star #2 _ #0]
+warning: src/Lib/LocalGL/TraceFormula/ChangingSigns.lean:137:71: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+✔ [9517/9843] Built Lib.ClassField.HeckeCharacter.SplittingCharExists (12s)
+✔ [9518/9843] Built Lib.Adelic.Landherr.SumOfTwoSquares (7.2s)
+✔ [9520/9843] Built Lib.ClassField.Global.Avatars (15s)
+⚠ [9523/9843] Replayed New.DiscreteSeries.MinorExpansion
+info: src/New/DiscreteSeries/MinorExpansion.lean:28:79: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: src/New/DiscreteSeries/MinorExpansion.lean:109:51: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [9524/9843] Built New.RealPlace.OpenCellBound (22s)
+info: src/New/RealPlace/OpenCellBound.lean:30:57: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: src/New/RealPlace/OpenCellBound.lean:75:47: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [9525/9843] Built New.RealPlace.ComplexGauge (24s)
+info: src/New/RealPlace/ComplexGauge.lean:102:51: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: src/New/RealPlace/ComplexGauge.lean:144:59: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: src/New/RealPlace/ComplexGauge.lean:170:26: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: src/New/RealPlace/ComplexGauge.lean:179:6: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: src/New/RealPlace/ComplexGauge.lean:179:54: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: src/New/RealPlace/ComplexGauge.lean:171:92: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✖ [9526/9843] Building Lib.Adelic.CuspForms.SmoothFormPairing (5.6s)
+trace: .> LEAN_PATH=/home/arbi/grh-simplify/grh-compact/.lake/packages/Cli/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/batteries/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/Qq/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/aesop/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/importGraph/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/plausible/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/mathlib/.lake/build/lib/lean:/tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean /home/arbi/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean --tstack=400000 /tmp/grh-compact-clean.dTUU3d/src/Lib/Adelic/CuspForms/SmoothFormPairing.lean -o /tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean/Lib/Adelic/CuspForms/SmoothFormPairing.olean -i /tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean/Lib/Adelic/CuspForms/SmoothFormPairing.ilean -c /tmp/grh-compact-clean.dTUU3d/.lake/build/ir/Lib/Adelic/CuspForms/SmoothFormPairing.c --setup /tmp/grh-compact-clean.dTUU3d/.lake/build/ir/Lib/Adelic/CuspForms/SmoothFormPairing.setup.json --json
+error: src/Lib/Adelic/CuspForms/SmoothFormPairing.lean:30:34: unsolved goals
+n n' : Type
+inst✝³ : Fintype n
+inst✝² : Fintype n'
+E : Type
+inst✝¹ : Field E
+inst✝ : CMType E
+ε : n ⊕ Unit ≃ n'
+γ : ↥(U (stdSpace E n).J)
+⊢ ↑↑((U.block ε) ((stdSpace E n).embFin γ, 1)) = (↑↑((U.block ε) (γ, 1))).map ⇑(algebraMap E (𝔸f E))
+warning: src/Lib/Adelic/CuspForms/SmoothFormPairing.lean:30:75: This simp argument is unused:
+  ← submatrix_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9527/9843] Built Lib.PadicHodge.WachKisin.KummerChart (10s)
+⚠ [9528/9843] Built New.Filling.NearTerms (18s)
+warning: src/New/Filling/NearTerms.lean:83:51: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9529/9843] Built Lib.Adelic.CuspForms.Petersson (21s)
+warning: src/Lib/Adelic/CuspForms/Petersson.lean:70:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+warning: src/Lib/Adelic/CuspForms/Petersson.lean:78:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+✔ [9530/9843] Built Lib.PadicHodge.BlochKato.CocycleContinuity (7.7s)
+⚠ [9531/9843] Built Lib.Cohomology.Hodge.DiagonalClass (8.7s)
+warning: src/Lib/Cohomology/Hodge/DiagonalClass.lean:51:40: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+✔ [9532/9843] Built Lib.PadicComparison.Primitive.PrimitiveComparison (19s)
+✔ [9533/9843] Built Lib.Shimura.Uniformisation.ThetaCoords (8.9s)
+✔ [9534/9843] Built Lib.Shimura.GoodReduction.HermitianAction (5.8s)
+✔ [9535/9843] Built Lib.Shimura.Uniformisation.RiemannFormAdelic (11s)
+✔ [9536/9843] Built Lib.Shimura.Transfer.MarkedPairs (4.5s)
+✔ [9537/9843] Built Lib.Cohomology.PointClass.LinePointClass (37s)
+✖ [9538/9843] Building Lib.Shimura.Uniformisation.AppellHumbert (22s)
+trace: .> LEAN_PATH=/home/arbi/grh-simplify/grh-compact/.lake/packages/Cli/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/batteries/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/Qq/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/aesop/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/importGraph/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/plausible/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/mathlib/.lake/build/lib/lean:/tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean /home/arbi/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean --tstack=400000 /tmp/grh-compact-clean.dTUU3d/src/Lib/Shimura/Uniformisation/AppellHumbert.lean -o /tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean/Lib/Shimura/Uniformisation/AppellHumbert.olean -i /tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean/Lib/Shimura/Uniformisation/AppellHumbert.ilean -c /tmp/grh-compact-clean.dTUU3d/.lake/build/ir/Lib/Shimura/Uniformisation/AppellHumbert.c --setup /tmp/grh-compact-clean.dTUU3d/.lake/build/ir/Lib/Shimura/Uniformisation/AppellHumbert.setup.json --json
+error: src/Lib/Shimura/Uniformisation/AppellHumbert.lean:33:60: Type mismatch: After simplification, term
+  Eq.symm (c ?m.200 ?m.201)
+ has type
+  2 • N.picClass.atPoint ?m.200 + 2 • N.picClass.atPoint ?m.201 =
+    N.picClass.atPoint (?m.200 + ?m.201) + N.picClass.atPoint (?m.200 - ?m.201)
+but is expected to have type
+  2 • ((N.pull (fst A A).left).mul (N.pull (snd A A).left)).picClass =
+    ((N.pull (fst A A + snd A A).left).mul (N.pull (fst A A - snd A A).left)).picClass
+✖ [9539/9843] Building New.Data.WeilDataOfE (7.5s)
+trace: .> LEAN_PATH=/home/arbi/grh-simplify/grh-compact/.lake/packages/Cli/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/batteries/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/Qq/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/aesop/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/importGraph/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/plausible/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/mathlib/.lake/build/lib/lean:/tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean /home/arbi/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean --tstack=400000 /tmp/grh-compact-clean.dTUU3d/src/New/Data/WeilDataOfE.lean -o /tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean/New/Data/WeilDataOfE.olean -i /tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean/New/Data/WeilDataOfE.ilean -c /tmp/grh-compact-clean.dTUU3d/.lake/build/ir/New/Data/WeilDataOfE.c --setup /tmp/grh-compact-clean.dTUU3d/.lake/build/ir/New/Data/WeilDataOfE.setup.json --json
+error: src/New/Data/WeilDataOfE.lean:54:69: `grind` failed
+case grind
+P : Parameters
+s p : ℕ
+hp : Fact (Nat.Prime p)
+R : Type u_1
+inst : CommRing R
+inst_1 : CharP R p
+v : P.Φ s
+h : ¬p ∣ P.N₁ s
+φ : 𝓞 (P.E s) →+* R
+n : ℕ
+c : 𝓞 (P.E s) ≃+* 𝓞 (P.E s)
+e : ℤ
+h_1 : c = RingEquiv.refl (𝓞 (P.E s)) ∧ e = 1
+h_2 : ¬P.ζ s ^ p ^ n = (algebraMap (𝓞 (P.E s)) (P.E s)) ((galOfPlaceInt (P.placeOfInt s (↑p ^ n))) ⟨P.ζ s, ⋯⟩)
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] Fact (Nat.Prime p)
+    [prop] CharP R p
+    [prop] ¬p ∣ P.N₀ * towerDeg s
+    [prop] c = RingEquiv.refl (𝓞 (P.E s)) ∧ e = 1
+    [prop] ¬P.ζ s ^ p ^ n = (algebraMap (𝓞 (P.E s)) (P.E s)) ((galOfPlaceInt (P.placeOfInt s (↑p ^ n))) ⟨P.ζ s, ⋯⟩)
+  [eqc] True propositions
+    [prop] Fact (Nat.Prime p)
+    [prop] c = RingEquiv.refl (𝓞 (P.E s)) ∧ e = 1
+    [prop] CharP R p
+    [prop] e = 1
+    [prop] c = RingEquiv.refl (𝓞 (P.E s))
+    [prop] IsIntegral ℤ (P.ζ s)
+  [eqc] False propositions
+    [prop] P.ζ s ^ p ^ n = (algebraMap (𝓞 (P.E s)) (P.E s)) ((galOfPlaceInt (P.placeOfInt s (↑p ^ n))) ⟨P.ζ s, ⋯⟩)
+    [prop] p ∣ P.N₀ * towerDeg s
+  [eqc] Equivalence classes
+    [eqc] {c, RingEquiv.refl (𝓞 (P.E s))}
+    [eqc] {e, 1}
+  [ematch] E-matching patterns
+    [thm] Nat.dvd_mul_left_of_dvd: [@Dvd.dvd `[ℕ] `[Nat.instDvd] #3 #2, @HMul.hMul `[ℕ] `[ℕ] `[ℕ] `[instHMul] #0 #2]
+    [thm] Nat.dvd_mul_right_of_dvd: [@Dvd.dvd `[ℕ] `[Nat.instDvd] #3 #2, @HMul.hMul `[ℕ] `[ℕ] `[ℕ] `[instHMul] #2 #0]
+    [thm] Nat.pow_pos: [@HPow.hPow `[ℕ] `[ℕ] `[ℕ] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[ℕ] `[ℕ] `[ℕ] `[instHPow] #2 #1]
+    [thm] natCast_apply_eq_smul: [@DFunLike.coe #7 #6 _ #5 (@NatCast.natCast _ #4 #1) #0]
+    [thm] natCast_apply_eq_const: [@DFunLike.coe #8 #7 _ #5 (@NatCast.natCast _ #4 #1) #0]
+    [thm] pow_apply: [@DFunLike.coe #9 #8 _ #6 (@HPow.hPow _ #10 _ _ #2 #1) #0]
+    [thm] pow_apply_eq_iterate: [@DFunLike.coe #8 #7 _ #6 (@HPow.hPow _ `[ℕ] _ _ #2 #1) #0]
+    [thm] mul_apply_eq_comp: [@DFunLike.coe #7 #6 _ #5 (@HMul.hMul _ _ _ _ #2 #1) #0]
+    [thm] mul_apply: [@DFunLike.coe #9 #8 _ #6 (@HMul.hMul _ _ _ _ #2 #1) #0]
+    [thm] map_zpow: [@DFunLike.coe #7 #9 _ #6 #2 (@HPow.hPow _ `[ℤ] _ _ #1 #0)]
+    [thm] map_pow: [@DFunLike.coe #7 #9 _ #6 #2 (@HPow.hPow _ `[ℕ] _ _ #1 #0)]
+    [thm] map_mul: [@DFunLike.coe #7 #9 _ #4 #2 (@HMul.hMul _ _ _ _ #1 #0)]
+    [thm] Inclusion.IntervalDyadicReal.mem_iff_mem_map: [@Membership.mem `[ℝ] `[Inclusion.Interval
+           Dyadic] `[Inclusion.instMembershipOfToSet] #0 #1]
+    [thm] Set.subset_def: [@LE.le _ _ #1 #0]
+  [cutsat] Assignment satisfying linear constraints
+    [assign] s := 2
+    [assign] p := 0
+    [assign] n := 0
+    [assign] e := 1
+    [assign] P.N₀ := 4
+    [assign] towerDeg s := 5
+    [assign] 「↑p ^ n」 := 0
+    [assign] 「p ^ n」 := 0
+[grind] Issues
+  [issue] non-linear divisibility constraint found
+        p ∣ P.N₀ * towerDeg s
+  [issue] ring term with unexpected instance
+        ↑p ^ n
+  [issue] ring term with unexpected instance
+        ↑p ^ n
+  [issue] ring term with unexpected instance
+        P.ζ s ^ p ^ n
+  [issue] ring term with unexpected instance
+        ↑p ^ n
+error: src/New/Data/WeilDataOfE.lean:54:69: `grind` failed
+case grind.1
+P : Parameters
+s p : ℕ
+hp : Fact (Nat.Prime p)
+R : Type u_1
+inst : CommRing R
+inst_1 : CharP R p
+v : P.Φ s
+h : ¬p ∣ P.N₁ s
+φ : 𝓞 (P.E s) →+* R
+n : ℕ
+c : 𝓞 (P.E s) ≃+* 𝓞 (P.E s)
+e : ℤ
+h_1 : c = starRingAut ∧ e = -1
+h_2 : ¬(P.ζ s ^ p ^ n)⁻¹ = (algebraMap (𝓞 (P.E s)) (P.E s)) ((galOfPlaceInt (P.placeOfInt s (-1 * ↑p ^ n))) ⟨P.ζ s, ⋯⟩)
+h_3 : P.ζ s ^ p ^ n = 0
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] Fact (Nat.Prime p)
+    [prop] CharP R p
+    [prop] ¬p ∣ P.N₀ * towerDeg s
+    [prop] c = starRingAut ∧ e = -1
+    [prop] ¬(P.ζ s ^ p ^ n)⁻¹ =
+            (algebraMap (𝓞 (P.E s)) (P.E s)) ((galOfPlaceInt (P.placeOfInt s (-1 * ↑p ^ n))) ⟨P.ζ s, ⋯⟩)
+    [prop] if P.ζ s ^ p ^ n = 0 then (P.ζ s ^ p ^ n)⁻¹ = 0 else P.ζ s ^ p ^ n * (P.ζ s ^ p ^ n)⁻¹ = 1
+    [prop] P.ζ s ^ p ^ n = 0
+  [eqc] True propositions
+    [prop] Fact (Nat.Prime p)
+    [prop] c = starRingAut ∧ e = -1
+    [prop] CharP R p
+    [prop] e = -1
+    [prop] (P.ζ s ^ p ^ n)⁻¹ = 0
+    [prop] P.ζ s ^ p ^ n = 0
+    [prop] c = starRingAut
+    [prop] if P.ζ s ^ p ^ n = 0 then (P.ζ s ^ p ^ n)⁻¹ = 0 else P.ζ s ^ p ^ n * (P.ζ s ^ p ^ n)⁻¹ = 1
+    [prop] IsIntegral ℤ (P.ζ s)
+  [eqc] False propositions
+    [prop] (P.ζ s ^ p ^ n)⁻¹ =
+          (algebraMap (𝓞 (P.E s)) (P.E s)) ((galOfPlaceInt (P.placeOfInt s (-1 * ↑p ^ n))) ⟨P.ζ s, ⋯⟩)
+    [prop] p ∣ P.N₀ * towerDeg s
+  [eqc] Equivalence classes
+    [eqc] {c, starRingAut}
+    [eqc] {e, -1}
+    [eqc] {(P.ζ s ^ p ^ n)⁻¹, 0, P.ζ s ^ p ^ n}
+  [cases] Case analyses
+    [cases] [1/2]: if P.ζ s ^ p ^ n = 0 then (P.ζ s ^ p ^ n)⁻¹ = 0 else P.ζ s ^ p ^ n * (P.ζ s ^ p ^ n)⁻¹ = 1
+      [cases] source: Initial goal
+  [ematch] E-matching patterns
+    [thm] Nat.dvd_mul_left_of_dvd: [@Dvd.dvd `[ℕ] `[Nat.instDvd] #3 #2, @HMul.hMul `[ℕ] `[ℕ] `[ℕ] `[instHMul] #0 #2]
+    [thm] Nat.dvd_mul_right_of_dvd: [@Dvd.dvd `[ℕ] `[Nat.instDvd] #3 #2, @HMul.hMul `[ℕ] `[ℕ] `[ℕ] `[instHMul] #2 #0]
+    [thm] Nat.pow_pos: [@HPow.hPow `[ℕ] `[ℕ] `[ℕ] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[ℕ] `[ℕ] `[ℕ] `[instHPow] #2 #1]
+    [thm] natCast_apply_eq_smul: [@DFunLike.coe #7 #6 _ #5 (@NatCast.natCast _ #4 #1) #0]
+    [thm] natCast_apply_eq_const: [@DFunLike.coe #8 #7 _ #5 (@NatCast.natCast _ #4 #1) #0]
+    [thm] pow_apply: [@DFunLike.coe #9 #8 _ #6 (@HPow.hPow _ #10 _ _ #2 #1) #0]
+    [thm] inv_apply: [@DFunLike.coe #8 #7 _ #5 (@Inv.inv _ #3 #1) #0]
+    [thm] pow_apply_eq_iterate: [@DFunLike.coe #8 #7 _ #6 (@HPow.hPow _ `[ℕ] _ _ #2 #1) #0]
+    [thm] mul_apply_eq_comp: [@DFunLike.coe #7 #6 _ #5 (@HMul.hMul _ _ _ _ #2 #1) #0]
+    [thm] mul_apply: [@DFunLike.coe #9 #8 _ #6 (@HMul.hMul _ _ _ _ #2 #1) #0]
+    [thm] map_zpow: [@DFunLike.coe #7 #9 _ #6 #2 (@HPow.hPow _ `[ℤ] _ _ #1 #0)]
+    [thm] map_pow: [@DFunLike.coe #7 #9 _ #6 #2 (@HPow.hPow _ `[ℕ] _ _ #1 #0)]
+    [thm] map_inv: [@DFunLike.coe #6 #8 _ #5 #1 (@Inv.inv _ _ #0)]
+    [thm] map_mul: [@DFunLike.coe #7 #9 _ #4 #2 (@HMul.hMul _ _ _ _ #1 #0)]
+    [thm] Inclusion.IntervalDyadicReal.mem_iff_mem_map: [@Membership.mem `[ℝ] `[Inclusion.Interval
+           Dyadic] `[Inclusion.instMembershipOfToSet] #0 #1]
+    [thm] Multiset.notMem_zero: [@Membership.mem #1 _ _ (@OfNat.ofNat _ `[0] _) #0]
+    [thm] Set.Icc.mk_zero: [@Subtype.mk #5 _ (@OfNat.ofNat _ `[0] _) #0]
+    [thm] Set.Icc.mk_one: [@Subtype.mk #5 _ (@OfNat.ofNat _ `[1] _) #0]
+    [thm] Set.Ico.mk_zero: [@Subtype.mk #6 _ (@OfNat.ofNat _ `[0] _) #0]
+    [thm] Set.Ioc.mk_one: [@Subtype.mk #6 _ (@OfNat.ofNat _ `[1] _) #0]
+    [thm] map_one: [@DFunLike.coe #5 #7 _ #2 #0 (@OfNat.ofNat _ `[1] _)]
+    [thm] map_zero: [@DFunLike.coe #5 #7 _ #2 #0 (@OfNat.ofNat _ `[0] _)]
+    [thm] one_apply: [@DFunLike.coe #7 #6 _ #4 (@OfNat.ofNat _ `[1] _) #0]
+    [thm] zero_apply: [@DFunLike.coe #7 #6 _ #4 (@OfNat.ofNat _ `[0] _) #0]
+    [thm] one_apply_eq_self: [@DFunLike.coe #5 #4 _ #3 (@OfNat.ofNat _ `[1] _) #0]
+    [thm] Set.subset_def: [@LE.le _ _ #1 #0]
+  [cutsat] Assignment satisfying linear constraints
+    [assign] s := 2
+    [assign] p := 0
+    [assign] n := 0
+    [assign] e := -1
+    [assign] P.N₀ := 4
+    [assign] towerDeg s := 5
+    [assign] 「↑p ^ n」 := 0
+    [assign] 「p ^ n」 := 0
+[grind] Issues
+  [issue] non-linear divisibility constraint found
+        p ∣ P.N₀ * towerDeg s
+  [issue] ring term with unexpected instance
+        ↑p ^ n
+  [issue] ring term with unexpected instance
+        ↑p ^ n
+  [issue] ring term with unexpected instance
+        P.ζ s ^ p ^ n
+  [issue] ring term with unexpected instance
+        P.ζ s ^ p ^ n
+  [issue] ring term with unexpected instance
+        P.ζ s ^ p ^ n
+warning: src/New/Data/WeilDataOfE.lean:53:4: This simp argument is unused:
+  (isCoprime_N₀_of_not_dvd h).pow_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [*, RingOfIntegers.ext_iff, galOfPlace_placeOfInt_zeta, IsCoprime.neg_left, star_c₀InE,
+    galOfPlaceInt.eq_1 v, sqrtNegDInE]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/New/Data/WeilDataOfE.lean:53:42: This simp argument is unused:
+  galOfPlace_placeOfInt_zeta
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [*, RingOfIntegers.ext_iff, (isCoprime_N₀_of_not_dvd h).pow_left, IsCoprime.neg_left, star_c₀InE,
+    galOfPlaceInt.eq_1 v, sqrtNegDInE]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/New/Data/WeilDataOfE.lean:53:70: This simp argument is unused:
+  IsCoprime.neg_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [*, RingOfIntegers.ext_iff, (isCoprime_N₀_of_not_dvd h).pow_left, galOfPlace_placeOfInt_zeta, star_c₀InE,
+    galOfPlaceInt.eq_1 v, sqrtNegDInE]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: src/New/Data/WeilDataOfE.lean:108:2: Type mismatch: After simplification, term
+  _root_.id (congrArg (fun x ↦ x ?m.720) e)
+ has type
+  (Φ (InfinitePlace.mk ((Φ 1).comp ↑g))) ?m.720 = (Φ 1) (g ?m.720)
+but is expected to have type
+  (Φ 1) ↑((galOfPlaceInt (?m.124 g x✝¹)) x✝) = (Φ 1) ↑(g • x✝)
+error: src/New/Data/WeilDataOfE.lean:108:2: Type mismatch: After simplification, term
+  _root_.id (congrArg (fun x ↦ x ?m.720) e)
+ has type
+  (starRingEnd ℂ) ((Φ (InfinitePlace.mk ((Φ 1).comp ↑g))) ?m.720) = (Φ 1) (g ?m.720)
+but is expected to have type
+  (Φ 1) ↑((galOfPlaceInt (?m.124 g x✝¹)) (star x✝)) = (Φ 1) ↑(g • x✝)
+✔ [9543/9843] Built Lib.ClassField.Places.Conjugation (5.9s)
+⚠ [9545/9843] Replayed New.DiscreteSeries.GaussianShape
+info: src/New/DiscreteSeries/GaussianShape.lean:74:36: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: src/New/DiscreteSeries/GaussianShape.lean:78:76: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/DiscreteSeries/GaussianShape.lean:78:76: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/DiscreteSeries/GaussianShape.lean:78:76: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/DiscreteSeries/GaussianShape.lean:78:76: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/DiscreteSeries/GaussianShape.lean:78:76: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+warning: src/New/DiscreteSeries/GaussianShape.lean:78:76: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+info: src/New/DiscreteSeries/GaussianShape.lean:84:51: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: src/New/DiscreteSeries/GaussianShape.lean:97:2: Try this:
+  [apply] field_simp
+✔ [9547/9843] Built Lib.ClassField.GreenbergWiles.SelmerBasic (6.0s)
+✔ [9548/9843] Built Lib.Adelic.Landherr.Landherr (12s)
+✔ [9549/9843] Built Lib.PadicHodge.WachKisin.DeRhamValues (6.1s)
+⚠ [9550/9843] Built Lib.PadicHodge.Crystalline.RegularityFrobenius (13s)
+warning: src/Lib/PadicHodge/Crystalline/RegularityFrobenius.lean:50:42: This simp argument is unused:
+  ← Pi.zero_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [← Pi.add_def]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: src/Lib/PadicHodge/Crystalline/RegularityFrobenius.lean:99:75: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+✔ [9552/9843] Built New.RealPlace.ComplexShells (27s)
+✔ [9553/9843] Built Lib.Weil.DualPair.Lift (6.8s)
+⚠ [9554/9843] Built New.Filling.GlobalSieve (30s)
+warning: src/New/Filling/GlobalSieve.lean:76:40: `div_nat_le_self_of_nonnneg` has been deprecated: Use `div_nat_le_self_of_nonneg` instead
+
+Hint: Replace the deprecated name:
+  div_nat_le_self_of_nonnn̵eg
+⚠ [9555/9843] Built Lib.Shimura.ThetaGroup.ComplexComparison (12s)
+warning: src/Lib/Shimura/ThetaGroup/ComplexComparison.lean:79:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+⚠ [9556/9843] Built Lib.Cohomology.Hodge.FixedPointFormula (16s)
+warning: src/Lib/Cohomology/Hodge/FixedPointFormula.lean:106:41: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+✔ [9557/9843] Built New.Filling.BoxPartition (36s)
+✔ [9558/9843] Built Lib.Shimura.ThetaModuli.ThetaTorus (10s)
+✔ [9559/9843] Built Lib.Shimura.GoodReduction.GaussUnfolding (11s)
+✔ [9566/9843] Built Lib.Cyclotomic.Kolyvagin.Components (3.2s)
+⚠ [9568/9843] Replayed New.DiscreteSeries.TwoFactorSetup
+warning: src/New/DiscreteSeries/TwoFactorSetup.lean:109:75: `Finset.sum_nonneg'` has been deprecated: Use `Finset.sum_nonneg` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ i ∈ s, 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : AddCommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [AddLeftMono N], (∀ (i : ι), 0 ≤ f i) → 0 ≤ ∑ i ∈ s, f i
+✔ [9569/9843] Built Lib.Shimura.HeckeTower.WildType (14s)
+✔ [9573/9843] Built Lib.ClassField.GreenbergWiles.EquivariantUnits (6.8s)
+✔ [9574/9843] Built Lib.Shimura.TraceFormula.DefiniteTrace (12s)
+⚠ [9575/9843] Built Lib.GaloisRep.BaseChange.UnitaryRoots (10s)
+warning: src/Lib/GaloisRep/BaseChange/UnitaryRoots.lean:123:74: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9576/9843] Built Lib.PadicHodge.WachKisin.CrystallinePeriodMatrix (14s)
+✔ [9577/9843] Built New.RealPlace.BandLimits (18s)
+⚠ [9578/9843] Built Lib.Shimura.CongruenceRelation.KernelReduction (19s)
+warning: src/Lib/Shimura/CongruenceRelation/KernelReduction.lean:220:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+✔ [9579/9843] Built Lib.PadicComparison.CrystallineFrobenius.CrystallineCohomology (37s)
+✔ [9580/9843] Built Lib.Cohomology.PointClass.PointClassProduct (8.3s)
+✖ [9581/9843] Building Lib.Shimura.Extension.ArcExtension (21s)
+trace: .> LEAN_PATH=/home/arbi/grh-simplify/grh-compact/.lake/packages/Cli/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/batteries/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/Qq/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/aesop/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/importGraph/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/plausible/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/mathlib/.lake/build/lib/lean:/tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean /home/arbi/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean --tstack=400000 /tmp/grh-compact-clean.dTUU3d/src/Lib/Shimura/Extension/ArcExtension.lean -o /tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean/Lib/Shimura/Extension/ArcExtension.olean -i /tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean/Lib/Shimura/Extension/ArcExtension.ilean -c /tmp/grh-compact-clean.dTUU3d/.lake/build/ir/Lib/Shimura/Extension/ArcExtension.c --setup /tmp/grh-compact-clean.dTUU3d/.lake/build/ir/Lib/Shimura/Extension/ArcExtension.setup.json --json
+error: src/Lib/Shimura/Extension/ArcExtension.lean:81:52: ring failed, ring expressions not equal
+V ι κ O : Type
+inst✝⁸ : FinComplexSpace V
+inst✝⁷ : CommRing O
+inst✝⁶ : ValuativeArc O
+A A' : Over (Spec ↧O)
+inst✝⁵ : AddObj A'
+s' : V →+ (MonoidalCategoryStruct.tensorUnit (Over (Spec ↧O)) ⟶ A')
+inst✝⁴ : Finite κ
+inst✝³ : IsAbelianScheme A
+inst✝² : Finite ι
+u : Uniformisation A V
+N : LineBundle A.left ι
+B : LatticeForm u.L
+χ : V → ℂ
+θ : V → ι → ℂ
+h : HasThetaCoords u.L (atGeneric ⇑u.expMap) N B χ θ
+inst✝¹ : IsPosRiemann B
+k₀ : ∀ l ∈ u.L, s' l = 0
+n : ℕ
+hn : IsUnit ↑n
+H : ∀ a ∈ RealComplexForm.dualLattice B, n • a ∈ u.L ∧ ∃ Φ, IsTranslationLift N (u.expMap a) Φ
+inst✝ : IsProper A'.hom
+M : LineBundle A'.left κ
+hM : M.IsProjEmbedding A'.hom
+hN : N.IsProjEmbedding A.hom
+c : N.picClass.ParallelogramLaw
+c' : M.picClass.ParallelogramLaw
+μ : ℕ
+θ' : V → κ → ℂ
+h' : HasThetaCoords u.L (atGeneric ⇑s') M (μ • B) (χ ^ μ) θ'
+k : ℕ
+hm : IsUnit ↑(μ + k.succ)
+⊢ 1 = 0
+error: src/Lib/Shimura/Extension/ArcExtension.lean:85:79: unsolved goals
+V ι κ O : Type
+inst✝⁸ : FinComplexSpace V
+inst✝⁷ : CommRing O
+inst✝⁶ : ValuativeArc O
+A A' : Over (Spec ↧O)
+inst✝⁵ : AddObj A'
+s' : V →+ (MonoidalCategoryStruct.tensorUnit (Over (Spec ↧O)) ⟶ A')
+inst✝⁴ : Finite κ
+inst✝³ : IsAbelianScheme A
+inst✝² : Finite ι
+u : Uniformisation A V
+N : LineBundle A.left ι
+B : LatticeForm u.L
+χ : V → ℂ
+θ : V → ι → ℂ
+h : HasThetaCoords u.L (atGeneric ⇑u.expMap) N B χ θ
+inst✝¹ : IsPosRiemann B
+n : ℕ
+M : LineBundle A'.left κ
+μ : ℕ
+θ' : V → κ → ℂ
+k : ℕ
+e : A ⟶ MonoidalCategoryStruct.tensorObj A A'
+k₀ : ∀ (l : V), u.expMap l = 0 → s' l = 0
+hn : IsUnit ↑n
+H : ∀ a ∈ RealComplexForm.dualLattice B, n • u.expMap a = 0 ∧ ∃ Φ, IsTranslationLift N (u.expMap a) Φ
+inst✝ : IsProper A'.hom
+hM : M.IsProjEmbedding A'.hom
+hN : N.IsProjEmbedding A.hom
+c : N.picClass.ParallelogramLaw
+c' : M.picClass.ParallelogramLaw
+h' : HasThetaCoords u.L (atGeneric ⇑s') M (μ • B) (χ ^ μ) θ'
+hm : IsUnit (↑μ + (↑k + 1))
+he : ∀ (z : V), u.expMap z ≫ e = lift (u.expMap z) (s' z)
+C :
+  (Pic.pull (Hom.left e)) ((M.pull (Hom.left (snd A A'))).mul ((N.pow (k + 1)).pull (Hom.left (fst A A')))).picClass =
+    μ • N.picClass + (k • N.picClass + N.picClass)
+i : e ≫ fst A A' = 𝟙 A
+⊢ (Pic.pull (Hom.left (e ≫ snd A A'))) M.picClass = μ • N.picClass
+⚠ [9582/9843] Built New.Core.ClassCountBound (6.9s)
+warning: src/New/Core/ClassCountBound.lean:31:29: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9584/9843] Built New.Filling.UnipotentCovolume (23s)
+✔ [9594/9843] Built Lib.ClassField.Places.LocalBasics (3.8s)
+ℹ [9598/9843] Built Lib.Shimura.GoodReduction.PeakContraction (13s)
+info: src/Lib/Shimura/GoodReduction/PeakContraction.lean:194:95: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [9606/9843] Built New.Filling.LinkPairing (24s)
+✔ [9607/9843] Built Lib.ClassField.GreenbergWiles.SplitPrimeReciprocity (10s)
+✔ [9608/9843] Built Lib.Shimura.TraceFormula.MarkedEqDefinite (15s)
+⚠ [9609/9843] Built Lib.GaloisRep.BaseChange.WeilDataExtension (17s)
+warning: src/Lib/GaloisRep/BaseChange/WeilDataExtension.lean:13:33: `multiplicity_eq_one_of_not_finiteMultiplicity` does not have the `[simp]` attribute
+warning: src/Lib/GaloisRep/BaseChange/WeilDataExtension.lean:72:4: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+warning: src/Lib/GaloisRep/BaseChange/WeilDataExtension.lean:58:34: macro 'Lean.Parser.Term.show' (expanded from 'lemma') produces deprecated syntax 'Mathlib.Tactic.Peel.peel': use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+✔ [9610/9843] Built Lib.Shimura.Deformation.DrinfeldLifting (21s)
+✔ [9613/9843] Built Lib.PadicComparison.HodgeTate.HodgeTateVectors (16s)
+✔ [9614/9843] Built Lib.Cohomology.PointClass.ProjectivePointClass (16s)
+✔ [9617/9843] Built Lib.PadicHodge.Comparison.CrystallineLimit (42s)
+✖ [9626/9843] Building Lib.Cyclotomic.Stickelberger.GaussSums (8.8s)
+trace: .> LEAN_PATH=/home/arbi/grh-simplify/grh-compact/.lake/packages/Cli/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/batteries/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/Qq/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/aesop/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/importGraph/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/plausible/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/mathlib/.lake/build/lib/lean:/tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean /home/arbi/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean --tstack=400000 /tmp/grh-compact-clean.dTUU3d/src/Lib/Cyclotomic/Stickelberger/GaussSums.lean -o /tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean/Lib/Cyclotomic/Stickelberger/GaussSums.olean -i /tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean/Lib/Cyclotomic/Stickelberger/GaussSums.ilean -c /tmp/grh-compact-clean.dTUU3d/.lake/build/ir/Lib/Cyclotomic/Stickelberger/GaussSums.c --setup /tmp/grh-compact-clean.dTUU3d/.lake/build/ir/Lib/Cyclotomic/Stickelberger/GaussSums.setup.json --json
+error: src/Lib/Cyclotomic/Stickelberger/GaussSums.lean:53:34: unsolved goals
+r p : ℕ
+inst✝ : NeZero r
+hp : Fact (Nat.Prime p)
+ψ : AddChar (ZMod p) (𝓞 Ω)
+χ : AddChar (ZMod r) (MulChar (ZMod p) (𝓞 Ω))
+g : ZMod r → DiscreteUnits Ω
+hg : ∀ (t : ZMod r), ↑(Additive.toMul (g t)) = ↑(gaussSum (χ t) ψ)
+σ : Gal(Ω/ℚ)
+⊢ ∀ (a b : ZMod r),
+    ↑(Additive.toMul
+          (DiscreteUnits.ofNeZero
+            ((algebraMap (𝓞 Ω) Ω) ((χ b)⁻¹ ↑((cycCharMod Ω p) σ)) *
+              (algebraMap (𝓞 Ω) Ω) ((χ a)⁻¹ ↑((cycCharMod Ω p) σ)))
+            ⋯)) =
+      ↑(Additive.toMul (DiscreteUnits.ofNeZero ↑((χ a)⁻¹ ↑((cycCharMod Ω p) σ)) ⋯)) *
+        ↑(Additive.toMul (DiscreteUnits.ofNeZero ↑((χ b)⁻¹ ↑((cycCharMod Ω p) σ)) ⋯))
+error: src/Lib/Cyclotomic/Stickelberger/GaussSums.lean:54:24: Type mismatch: After simplification, term
+  id (congrArg RingOfIntegers.val (gaussSum_mulShift_eq (χ (↑((cycCharMod Ω r) σ) * t)) ψ ((cycCharMod Ω p) σ)))
+ has type
+  @Eq Ω
+    (∑ x,
+      (algebraMap (𝓞 Ω) Ω) ((χ (↑((cycCharMod Ω r) σ) * t)) ↑x) * (algebraMap (𝓞 Ω) Ω) (ψ (↑((cycCharMod Ω p) σ) * ↑x)))
+    ((algebraMap (𝓞 Ω) Ω) ((χ (↑((cycCharMod Ω r) σ) * t))⁻¹ ↑((cycCharMod Ω p) σ)) *
+      ∑ x, (algebraMap (𝓞 Ω) Ω) ((χ (↑((cycCharMod Ω r) σ) * t)) ↑x) * (algebraMap (𝓞 Ω) Ω) (ψ ↑x))
+but is expected to have type
+  @Eq Ω
+    (∑ x,
+      (algebraMap (𝓞 Ω) Ω) ((χ (↑((cycCharMod Ω r) σ) * t)) ↑x) * (algebraMap (𝓞 Ω) Ω) (ψ (↑((cycCharMod Ω p) σ) * ↑x)))
+    (↑(Additive.toMul (DiscreteUnits.ofNeZero ↑((χ (↑((cycCharMod Ω r) σ) * t))⁻¹ ↑((cycCharMod Ω p) σ)) ⋯)) *
+      ∑ x, (algebraMap (𝓞 Ω) Ω) ((χ (↑((cycCharMod Ω r) σ) * t)) ↑x) * (algebraMap (𝓞 Ω) Ω) (ψ ↑x))
+error: src/Lib/Cyclotomic/Stickelberger/GaussSums.lean:86:4: Type mismatch: After simplification, term
+  id (congrArg RingOfIntegers.val (Eq.symm (gaussSum_mul_gaussSum_eq_card h hψ)))
+ has type
+  @Eq Ω (↑p) (↑(Additive.toMul (g t)) * (algebraMap (𝓞 Ω) Ω) (gaussSum (χ t)⁻¹ ψ⁻¹))
+but is expected to have type
+  @Eq Ω (↑(Additive.toMul (DiscreteUnits.ofNeZero ↑p ⋯)))
+    (↑(Additive.toMul (g t)) * (algebraMap (𝓞 Ω) Ω) (gaussSum (χ t)⁻¹ ψ⁻¹))
+⚠ [9634/9843] Built New.Filling.AmplitudeSums (29s)
+warning: src/New/Filling/AmplitudeSums.lean:83:26: `Fintype.prod_mono'` has been deprecated: Use `Fintype.prod_mono` instead
+
+Hint: Replace the deprecated name:
+  p̵r̵o̵d̵_̵m̵o̵n̵o̵'̵F̲i̲n̲t̲y̲p̲e̲.̲p̲r̲o̲d̲_̲m̲o̲n̲o̲
+✔ [9636/9843] Built New.RealPlace.BesselCut (19s)
+✔ [9642/9843] Built New.RealPlace.VolumeKernel (15s)
+✔ [9643/9843] Built Lib.ClassField.GreenbergWiles.ProjectiveCount (18s)
+✔ [9647/9843] Built Lib.General.Geometry.Lefschetz (17s)
+✔ [9659/9843] Built Lib.PadicHodge.Limit.HodgeTateProjectors (13s)
+✔ [9662/9843] Built New.Filling.SchurTest (18s)
+✔ [9671/9843] Built Lib.ClassField.GreenbergWiles.GreenbergWilesBound (9.9s)
+✔ [9675/9843] Built New.Filling.GlobalToLocal (29s)
+✔ [9679/9843] Built Lib.PadicHodge.Herr.GaloisLattices (4.8s)
+✔ [9686/9843] Built Lib.PadicHodge.Limit.LocalLimit (17s)
+⚠ [9696/9843] Built New.Filling.ThinClasses (15s)
+warning: src/New/Filling/ThinClasses.lean:64:59: `Finset.one_le_prod''` has been deprecated: Use `Finset.one_le_prod` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : CommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [MulLeftMono N], (∀ i ∈ s, 1 ≤ f i) → 1 ≤ ∏ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : CommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [MulLeftMono N], (∀ (i : ι), 1 ≤ f i) → 1 ≤ ∏ i ∈ s, f i
+warning: src/New/Filling/ThinClasses.lean:64:59: `Finset.one_le_prod''` has been deprecated: Use `Finset.one_le_prod` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : CommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [MulLeftMono N], (∀ i ∈ s, 1 ≤ f i) → 1 ≤ ∏ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : CommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [MulLeftMono N], (∀ (i : ι), 1 ≤ f i) → 1 ≤ ∏ i ∈ s, f i
+warning: src/New/Filling/ThinClasses.lean:64:59: `Finset.one_le_prod''` has been deprecated: Use `Finset.one_le_prod` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : CommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [MulLeftMono N], (∀ i ∈ s, 1 ≤ f i) → 1 ≤ ∏ i ∈ s, f i
+instead of
+  ∀ {ι : Type u_1} {N : Type u_5} [inst : CommMonoid N] [inst_1 : Preorder N] {f : ι → N} {s : Finset ι}
+    [MulLeftMono N], (∀ (i : ι), 1 ≤ f i) → 1 ≤ ∏ i ∈ s, f i
+warning: src/New/Filling/ThinClasses.lean:78:60: `Fintype.prod_mono'` has been deprecated: Use `Fintype.prod_mono` instead
+
+Hint: Replace the deprecated name:
+  p̵r̵o̵d̵_̵m̵o̵n̵o̵'̵F̲i̲n̲t̲y̲p̲e̲.̲p̲r̲o̲d̲_̲m̲o̲n̲o̲
+✔ [9697/9843] Built Lib.ClassField.GreenbergWiles.SelmerRelations (18s)
+✔ [9700/9843] Built Lib.Shimura.Eigenspace.EigenQuotient (69s)
+⚠ [9706/9843] Built New.Filling.FixedLines (23s)
+info: src/New/Filling/FixedLines.lean:69:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: src/New/Filling/FixedLines.lean:142:39: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  prod_le_prod'̵
+✔ [9708/9843] Built Lib.PadicHodge.Crystalline.GoodCriterion (4.4s)
+✔ [9719/9843] Built New.Filling.BlockBound (26s)
+✔ [9721/9843] Built Lib.Cohomology.PointClass.GaloisRep (37s)
+✔ [9733/9843] Built Lib.PadicHodge.Characters.UnramifiedPeriods (14s)
+⚠ [9751/9843] Built Lib.PadicHodge.Characters.LocalCharacters (6.4s)
+warning: src/Lib/PadicHodge/Characters/LocalCharacters.lean:77:2: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+✔ [9770/9843] Built New.Filling.CrudeEnergy (22s)
+⚠ [9776/9843] Built Lib.GaloisRep.Division.MultiplicityFreeSum (19s)
+warning: src/Lib/GaloisRep/Division/MultiplicityFreeSum.lean:84:2: `MvPolynomial.coeff_zero` has been deprecated: Use `AddMonoidAlgebra.coeff_zero` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R], AddMonoidAlgebra.coeff 0 = 0
+instead of
+  ∀ {R : Type u} {σ : Type u_1} [inst : CommSemiring R], AddMonoidAlgebra.coeff 0 = 0
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coeff_zero` to `AddMonoidAlgebra.coeff_zero x`).
+✖ [9814/9843] Building Lib.PadicHodge.WachGamma.KisinModuleDefs (251s)
+trace: .> LEAN_PATH=/home/arbi/grh-simplify/grh-compact/.lake/packages/Cli/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/batteries/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/Qq/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/aesop/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/importGraph/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/plausible/.lake/build/lib/lean:/home/arbi/grh-simplify/grh-compact/.lake/packages/mathlib/.lake/build/lib/lean:/tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean /home/arbi/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean --tstack=400000 /tmp/grh-compact-clean.dTUU3d/src/Lib/PadicHodge/WachGamma/KisinModuleDefs.lean -o /tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean/Lib/PadicHodge/WachGamma/KisinModuleDefs.olean -i /tmp/grh-compact-clean.dTUU3d/.lake/build/lib/lean/Lib/PadicHodge/WachGamma/KisinModuleDefs.ilean -c /tmp/grh-compact-clean.dTUU3d/.lake/build/ir/Lib/PadicHodge/WachGamma/KisinModuleDefs.c --setup /tmp/grh-compact-clean.dTUU3d/.lake/build/ir/Lib/PadicHodge/WachGamma/KisinModuleDefs.setup.json --json
+warning: src/Lib/PadicHodge/WachGamma/KisinModuleDefs.lean:56:59: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+error: src/Lib/PadicHodge/WachGamma/KisinModuleDefs.lean:80:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (4000000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: src/Lib/PadicHodge/WachGamma/KisinModuleDefs.lean:101:57: Application type mismatch: The argument
+  fun a x x_1 ↦ ?m.370
+has type
+  (a : φ • (DiagTensor.mk x) 1 - (DiagTensor.mk x) 1 ∈ smallPart m) →
+    (x : ?m.371 a) → (x_1 : ?m.372 a x) → ?m.373 a x x_1
+but is expected to have type
+  φ • (DiagTensor.mk x) 1 - (DiagTensor.mk x) 1 ∈ smallPart m →
+    ∃ x_1, ∃ a ∈ wittMaxIdeal, ↑p ^ m ∣ x - (algebraMap ℤ_[p] WittCFlat) x_1 - (algebraMap Ainf WittCFlat) a
+in the application
+  ⟨Exists.imp ?m.365 (artin_schreier_witt 1 x), fun a x x_1 ↦ ?m.370⟩
+error: src/Lib/PadicHodge/WachGamma/KisinModuleDefs.lean:101:65: Invalid `⟨...⟩` notation: The expected type of this term could not be determined
+warning: src/Lib/PadicHodge/WachGamma/KisinModuleDefs.lean:101:49: aesop: failed to prove the goal after exhaustive search.
+error: src/Lib/PadicHodge/WachGamma/KisinModuleDefs.lean:101:46: unsolved goals
+p : ℕ
+inst : ThePrime p
+Γ : GroupOverGp p
+m : ℕ
+ρ : Rep.{u_1, 0, 0} ℤ_[p] GroupOverGp.G
+L : DiagTensor ρ →ₗ[WittCFlat] DiagTensor (Rep.of (charRep (QuotSpan (↑p ^ m)) χ))
+this : ∀ (d : DiagTensor (Rep.of (charRep (QuotSpan (↑p ^ m)) χ))), p ^ m • d = L 0 :=
+  diagTensor_induction
+    (of_eq_true
+      (Eq.trans
+        (forall_congr fun a ↦
+          Eq.trans
+            (forall_congr fun t ↦
+              Eq.trans
+                (_root_.congr
+                  (congrArg Eq
+                    (Eq.trans (smallPart_spec._simp_1_1 (DiagTensor.mk a) (p ^ m) t)
+                      (Eq.trans
+                        (congrArg (⇑(DiagTensor.mk a)) (nsmul_quot_eq_zero (of_eq_true (dvd_refl._simp_1 (↑p ^ m))) t))
+                        (map_zero (DiagTensor.mk a)))))
+                  (map_zero L))
+                (eq_self 0))
+            (implies_true (QuotSpan (↑p ^ m))))
+        (implies_true WittCFlat)))
+    (of_eq_true
+      (Eq.trans
+        (forall_congr fun x ↦
+          Eq.trans
+            (forall_congr fun y ↦
+              Eq.trans
+                (implies_congr_ctx (congrArg (Eq (p ^ m • x)) (map_zero L)) fun a ↦
+                  Eq.trans
+                    (implies_congr_ctx (congrArg (Eq (p ^ m • y)) (map_zero L)) fun a_1 ↦
+                      Eq.trans
+                        (_root_.congr
+                          (congrArg Eq
+                            (Eq.trans (smul_add (p ^ m) x y)
+                              (Eq.trans (_root_.congr (congrArg HAdd.hAdd a) a_1) (add_zero 0))))
+                          (map_zero L))
+                        (eq_self 0))
+                    (implies_true (p ^ m • y = 0)))
+                (implies_true (p ^ m • x = 0)))
+            (implies_true (DiagTensor (Rep.of (charRep (QuotSpan (↑p ^ m)) χ)))))
+        (implies_true (DiagTensor (Rep.of (charRep (QuotSpan (↑p ^ m)) χ))))))
+h : ∀ (y : ↑ρ), ∀ᶠ (h : GroupOverGp.G) in nearOne GroupOverGp.G, ∃ w, (ρ.ρ h) y = p ^ m • w + y
+s : Function.Surjective fun x ↦ (DiagTensor.mk x) 1
+M :
+  ∀ (x : WittCFlat), (DiagTensor.mk x) 1 ∈ smallPart m ↔ ∃ a ∈ wittMaxIdeal, ↑p ^ m ∣ x - (algebraMap Ainf WittCFlat) a
+a : WittCFlat
+⊢ (DiagTensor.mk (WittVector.frobenius a)) 1 = φ • (DiagTensor.mk a) 1
+warning: src/Lib/PadicHodge/WachGamma/KisinModuleDefs.lean:104:4: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
+error: src/Lib/PadicHodge/WachGamma/KisinModuleDefs.lean:109:4: Type mismatch: After simplification, term
+  fun x ↦ x
+ has type
+  ?m.663 → ?m.663
+but is expected to have type
+  L ((DiagTensor.mk (toGp x✝¹ • x)) y) - L ((DiagTensor.mk x) y) ∈ smallPart m →
+    L (inr x✝¹ • (DiagTensor.mk x) y) - L ((DiagTensor.mk x) y) ∈ smallPart m
+error: src/Lib/PadicHodge/WachGamma/KisinModuleDefs.lean:111:2: No goals to be solved
+warning: src/Lib/PadicHodge/WachGamma/KisinModuleDefs.lean:99:4: This simp argument is unused:
+  phi_smul_wittCFlat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [s.forall, s.exists, mk_surjective.forall, mk_surjective.exists, -map_sub,
+    show ∀ c, (.mk 1 (mk _ c) : type_of% (L 0)) = .mk _ 1 from includeRight.commutes, eq_zero_iff_dvd,
+    ← DiagTensor.mk.map_sub₂, mem_span_singleton, ← algebraMap_eq_smul_one, sub_eq_iff_eq_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Some required targets logged failures:
+- Lib.Weil.Fock.FockHarmonicCoeff
+- Lib.Shimura.ThetaModuli.FlatClosure
+- Lib.Adelic.CuspForms.SmoothFormPairing
+- Lib.Shimura.Uniformisation.AppellHumbert
+- New.Data.WeilDataOfE
+- Lib.Shimura.Extension.ArcExtension
+- Lib.Cyclotomic.Stickelberger.GaussSums
+- Lib.PadicHodge.WachGamma.KisinModuleDefs
+error: build failed

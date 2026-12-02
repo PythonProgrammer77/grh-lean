@@ -1,0 +1,3 @@
+/tmp/grh-compact-clean.dTUU3d/src/Lib/Shimura/ThetaModuli/FlatClosure.lean:147:16: warning: syntax 'Mathlib.Tactic.Peel.peel' has been deprecated: use `gconvert` or `congr!` instead of `peel`
+
+Note: This linter can be disabled with `set_option linter.deprecated.syntax false`
