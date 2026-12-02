@@ -129,19 +129,16 @@ lemma star_inequality {P} {D : Data P} : D.m * D.remainder ≤ D.logB ^ 2 * D.bu
     grw [def_h, ← abs_mainHeight_add_remainder_le, ← neg_le_abs, ← le_abs_self,
       ← (HasLogBound.pos D : 0 < L)]
     simp
-  let δ := 5 * d * log (1 + D.b ^ 2) * D.budget
-  have both : d * (D.mainHeight - 3 * L) ≤ d * (D.mainHeight - D.m * D.remainder + L + 4 *
-    D.x ^ 99 + 10 * log (1 + D.b ^ 2) * D.budget) := calc
-    _ ≤ d * h + (d - n) * -h + 2 * δ := (integral_forms_long i big index short).trans_eq (by ring)
-                    -- the missing dimensions are a share `4 / b²`, and the index is small
-    _ ≤ d * h + 4 / D.b ^ 2 * d * (D.b ^ 2 * D.x ^ 99) + 2 * δ := by
+  have rank_le : (n : ℝ) ≤ D.rowDim := mod_cast Fintype.card_fin n ▸ i.fintype_card_le_finrank
+  -- Only the missing dimensions pay the crude bound for the negative log-length.
+  have loss : (d - n) * -h ≤ 4 * d * D.x ^ 99 := calc
+    _ ≤ (4 / D.b ^ 2 * d) * (D.b ^ 2 * D.x ^ 99) := by
       grw [crude, show d - n ≤ 4 / D.b ^ 2 * d by linarith]
-      exact sub_nonneg.2 (mod_cast Fintype.card_fin n ▸ i.fintype_card_le_finrank : (n : ℝ) ≤
-        D.rowDim)
-    _ = _ := by rw [def_h]; dsimp [δ]; field [exp_ne_zero]
-  -- divide by `d`; `h_main` cancels
+    _ = _ := by field [exp_ne_zero]
   calc D.m * D.remainder ≤ 4 * L + 4 * D.x ^ 99 + 10 * log (1 + D.b ^ 2) * D.budget := by
-        linarith [le_of_mul_le_mul_left both d0]
+        apply (mul_le_mul_iff_right₀ d0).mp
+        dsimp only [h, d, L] at loss ⊢
+        linarith only [loss, integral_forms_long i big index short]
     _ ≤ _ := D.le_of_hasLogBound
 
 /-- One-sided bound: for parameters N₀, d as in `Parameters` and 0 < ε < 1/100, the remainder

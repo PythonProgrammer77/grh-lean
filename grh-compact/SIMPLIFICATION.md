@@ -235,6 +235,21 @@ byte-for-byte to baseline. The logs are `.lake/simplify/short-index.log`,
 walk in the separate baseline process loaded its environment before
 these edits.
 
+### Bound only the missing dimensions
+
+In `star_inequality`, write d for the row dimension, n for the number
+selected, and h for the logarithmic length bound. The contribution of
+the missing rows is (d − n)(−h). I bounded this one term using the
+codimension estimate and the crude length estimate. The final scalar
+comparison then follows by multiplying by the positive d and applying
+linear arithmetic to the upper and lower covolume bounds. This removes
+the second long comparison of total heights from the proof.
+
+This stage has 112,819 physical lines, 76,149 code lines and 7,419,292
+bytes in 794 build-input files. The incremental build through Main and
+all five type and axiom checks passed. The logs have the prefix
+`.lake/simplify/dimension-loss`.
+
 ## Recovery
 
 Run from the compact edition's directory. The local logs in
