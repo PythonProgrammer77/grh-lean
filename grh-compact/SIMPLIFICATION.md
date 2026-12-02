@@ -19,10 +19,19 @@ All nine dependency checkout HEADs matched the lockfile and all nine had
 clean Git status. The project initially had cached external artifacts and
 no `.lake/build`. Its Lean search path contains the nine package artifact
 directories, this compact project's build directory, and the pinned
-toolchain. A first-party build is in progress. Baseline axiom results are
-pending. The upstream README reports a successful build, three axioms for
-the exports, kernel replay and Comparator acceptance. Those last two are
-upstream reports.
+toolchain. The clean first-party baseline build completed with 9,843 Lake
+jobs. It emitted 290 warning lines. A subsequent Lean invocation checked
+the exact type expression of each export and a second ran the axiom audit.
+The upstream README also reports kernel replay and Comparator acceptance.
+I did not run those two additional upstream checks.
+
+| Audited theorem | Axioms reported by Lean |
+| --- | --- |
+| `riemannHypothesis` | `propext`, `Classical.choice`, `Quot.sound` |
+| `riemannZeta_eq_zero_re` | `propext`, `Classical.choice`, `Quot.sound` |
+| `LFunction_ne_zero_of_half_lt_re` | `propext`, `Classical.choice`, `Quot.sound` |
+| `LFunction_eq_zero_re` | `propext`, `Classical.choice`, `Quot.sound` |
+| `LFunction_eq_zero_re_of_isPrimitive` | `propext`, `Classical.choice`, `Quot.sound` |
 
 ### Source measurements
 
@@ -44,8 +53,10 @@ measured before decoding. Additional files or directories can be passed
 explicitly. The comparator fixture contains five upstream `sorry`
 placeholders. No file under `src` imports the fixture or an audit script.
 There are no generated proof sources or external first-party proof data in
-the initial build. The target here is 10,000 **physical** lines, which would
-also meet the code-line bound.
+the initial build. Including the two new type and dependency diagnostics
+brings the pre-edit inventory to 798 files, 112,911 physical lines,
+76,213 code lines and 7,423,601 bytes. The target here is 10,000
+**physical** lines, which would also meet the code-line bound.
 
 ### What the five theorems say
 
